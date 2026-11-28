@@ -1,0 +1,19 @@
+{
+  "name": "kardshelp",
+  "productName": "KARDSHELP",
+  "version": "0.1.0",
+  "description": "KARDS deck checker & meta companion — offline deck import, collection gap analysis, ladder environment insights",
+  "main": "src/main.js",
+  "author": "ayuan",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "preview": "node scripts/make_preview.js",
+    "test": "node scripts/selftest.js",
+    "build:data": "python scripts/make_cards.py && python scripts/make_owned.py && python scripts/make_decks.py"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

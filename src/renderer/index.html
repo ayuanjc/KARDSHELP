@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' data: file: https:; style-src 'self' 'unsafe-inline' file:; script-src 'self' file:">
+<title>KARDSHELP</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><span class="logo">K</span><div class="brand-txt"><b>KARDSHELP</b><small>卡组对照你的收藏</small></div></div>
+    <nav>
+      <button class="nav-item active" data-view="check"><span class="ico">1</span>卡组检查</button>
+      <button class="nav-item" data-view="meta"><span class="ico">2</span>天梯环境</button>
+      <button class="nav-item" data-view="collection"><span class="ico">3</span>我的收藏</button>
+      <button class="nav-item" data-view="decks"><span class="ico">4</span>卡组库</button>
+      <button class="nav-item" data-view="api"><span class="ico">5</span>本地接口</button>
+    </nav>
+    <div class="side-foot"><span id="ownedBadge">收藏 —</span><span id="apiBadge">API :—</span>
+      <button id="btnTheme" class="theme-btn">主题：跟随系统</button>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="view active" id="view-check">
+      <header class="page-head"><h1>卡组检查</h1><p>把游戏里 Copy Deck 的文本粘进来，立刻看出缺哪几张、够不够组。</p></header>
+      <div class="paste-card">
+        <textarea id="deckInput" spellcheck="false" placeholder="4x (1K) 帝国敕令&#10;2x (3K) MONTY&#10;1x (5K) 威尔士卫队"></textarea>
+        <div class="paste-bar">
+          <span id="parseHint" class="hint"></span>
+          <div class="btns">
+            <button id="btnSample" class="ghost">示例</button>
+            <button id="btnClear" class="ghost">清空</button>
+            <button id="btnCheck" class="primary">检查缺卡</button>
+          </div>
+        </div>
+      </div>
+      <div id="resultEmpty" class="empty">粘贴卡组后点「检查缺卡」</div>
+      <div id="resultBody" class="result hidden"></div>
+    </section>
+    <section class="view" id="view-meta">
+      <header class="page-head"><h1>天梯环境</h1><p>基于卡组库的真实统计：阵营占比、卡牌出场率、费用曲线。</p></header>
+      <div class="stats" id="metaStats"></div>
+      <p class="sub" id="metaSub"></p>
+      <div class="grid-2">
+        <div class="panel"><div class="panel-title">阵营分布<span class="tiny" id="metaSource"></span></div><div id="factionBars"></div></div>
+        <div class="panel"><div class="panel-title">费用曲线</div><div id="curveBox" class="curve"></div></div>
+      </div>
+      <div class="panel"><div class="panel-title">出场率最高的卡<span class="tiny"> ✓ = 你已拥有</span></div><div id="hotCards" class="hot-list"></div></div>
+    </section>
+    <section class="view" id="view-collection">
+      <header class="page-head"><h1>我的收藏</h1><p>直接读取游戏内存里的真实库存：不用手抄，也不用导出 CSV。</p></header>
+      <div class="panel read-panel">
+        <div class="panel-title">读取我的收藏<span class="tiny" id="readFile"></span></div>
+        <div class="read-steps" id="readSteps"></div>
+        <div class="toolbar" style="margin-bottom:0">
+          <button id="btnRead" class="primary">一键读取我的收藏</button>
+          <button id="btnReadHelp" class="ghost">怎么读取？</button>
+          <span class="tiny" id="readStatus"></span>
+        </div>
+        <div class="read-help hidden" id="readHelp"></div>
+      </div>
+      <div class="stats" id="colStats"></div>
+      <div class="toolbar">
+        <input id="colSearch" type="search" placeholder="搜索卡名 / 阵营">
+        <button id="btnImport" class="ghost">导入新收藏 CSV</button>
+        <button id="btnReset" class="ghost">恢复内置</button>
+        <input id="fileInput" type="file" accept=".csv,.json" class="hidden">
+      </div>
+      <div class="panel table-wrap"><table class="tbl" id="colTable"></table></div>
+    </section>
+    <section class="view" id="view-decks">
+      <header class="page-head"><h1>卡组库</h1><p>社区高评分卡组，点开在浏览器查看原页。</p></header>
+      <div class="toolbar"><select id="deckFilter"><option value="">全部阵营</option></select><span class="tiny" id="deckCount"></span></div>
+      <div id="deckList" class="deck-grid"></div>
+    </section>
+    <section class="view" id="view-api">
+      <header class="page-head"><h1>本地接口</h1><p>把收藏、卡池、卡组和缺卡计算暴露给本地 agent 或脚本。</p></header>
+      <div class="panel"><div class="panel-title">服务地址</div>
+        <div class="api-url" id="apiUrl">http://127.0.0.1:—</div>
+        <pre class="api-docs" id="apiDocs"></pre>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="../core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

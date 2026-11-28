@@ -1,0 +1,4077 @@
+[
+{
+"id": "36021",
+"slug": "rate-my-deck-10",
+"url": "https://decks.kards.com/decks/36021-rate-my-deck-10",
+"title": "RATE MY DECK",
+"author": "Georgy Zhukov#1268",
+"nations": "BRITAIN (32) ANZAC (7)",
+"rating": "1",
+"views": "341",
+"updated": "12 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "85 PIONEER COMPANY",
+"count": 1,
+"slug": "85_pioneer_company",
+"titleZh": "第 85 先锋连",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "MONTY",
+"count": 1,
+"slug": "monty",
+"titleZh": "蒙哥马利",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "UNIVERSAL CARRIER",
+"count": 1,
+"slug": "universal_carrier",
+"titleZh": "通用载具",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "COLOSSUS",
+"count": 2,
+"slug": "colossus",
+"titleZh": "巨人计算机",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "2nd WEST AFRICA",
+"count": 3,
+"slug": "2nd_west_africa",
+"titleZh": "第 2 西非旅",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "DINGO",
+"count": 3,
+"slug": "dingo",
+"titleZh": "丁格犬侦察车",
+"faction": "Anzac",
+"kredits": 1
+},
+{
+"name": "PAMS",
+"count": 3,
+"slug": "pams",
+"titleZh": "警察辅助信使队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "No. 46 COMMANDO",
+"count": 4,
+"slug": "no_46_commando",
+"titleZh": "第 46 突击队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "PROTECTED CONVOY",
+"count": 4,
+"slug": "protected_convoy",
+"titleZh": "护送航运",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "PLANNED ATTACK",
+"count": 3,
+"slug": "planned_attack",
+"titleZh": "预定攻势",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "ROYAL RESEARCH",
+"count": 1,
+"slug": "royal_research",
+"titleZh": "皇家研发",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "ULTRA",
+"count": 1,
+"slug": "ultra",
+"titleZh": "ULTRA",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "NZANS",
+"count": 2,
+"slug": "nzans",
+"titleZh": "新西兰陆军护理队",
+"faction": "Anzac",
+"kredits": 3
+},
+{
+"name": "METEOR",
+"count": 1,
+"slug": "meteor",
+"titleZh": "流星",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "THE ROCK OF GIBRALTAR",
+"count": 1,
+"slug": "the_rock_of_gibraltar",
+"titleZh": "直布罗陀巨岩",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "MOSQUITO B Mk IV",
+"count": 2,
+"slug": "mosquito_b_mk_iv",
+"titleZh": "蚊式 B Mk IV",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "NATIONAL SERVICE",
+"count": 1,
+"slug": "national_service",
+"titleZh": "国民服役",
+"faction": "Britain",
+"kredits": 5
+},
+{
+"name": "ROYAL SUSSEX REGIMENT",
+"count": 2,
+"slug": "royal_sussex_regiment",
+"titleZh": "皇家萨塞克斯团",
+"faction": "Britain",
+"kredits": 5
+},
+{
+"name": "WAVE AFTER WAVE",
+"count": 1,
+"slug": "wave_after_wave",
+"titleZh": "高潮迭起",
+"faction": "Britain",
+"kredits": 6
+},
+{
+"name": "THE ANZAC SPIRIT",
+"count": 2,
+"slug": "the_anzac_spirit",
+"titleZh": "澳新军团精神",
+"faction": "Anzac",
+"kredits": 8
+}
+]
+},
+{
+"id": "36052",
+"slug": "continuation-war",
+"url": "https://decks.kards.com/decks/36052-continuation-war",
+"title": "CONTINUATION WAR SORES#3153",
+"author": "",
+"nations": "GERMANY (30) FINLAND (9)",
+"rating": "-1",
+"views": "744",
+"updated": "10 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "158. NACHSCHUB",
+"count": 1,
+"slug": "158_nachschub",
+"titleZh": "第 158 补给营",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "30. INFANTRY REGIMENT",
+"count": 1,
+"slug": "30_infantry_regiment",
+"titleZh": "第 30 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "SUPPRESSION",
+"count": 2,
+"slug": "suppression",
+"titleZh": "抑制",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "PANZER II-C",
+"count": 3,
+"slug": "panzer_iic",
+"titleZh": "二号坦克 C 型",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "102. GRENADIER",
+"count": 4,
+"slug": "102_grenadier_vet",
+"titleZh": "第 102 掷弹兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "22. INFANTRY REGIMENT",
+"count": 1,
+"slug": "22_infantry_regiment",
+"titleZh": "第 22 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "HEINKEL HE 115",
+"count": 1,
+"slug": "heinkel_he_115",
+"titleZh": "He 115",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "96. INFANTRY REGIMENT",
+"count": 1,
+"slug": "96_infantry_regiment",
+"titleZh": "第 96 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "SALPA LINE",
+"count": 2,
+"slug": "salpa_line",
+"titleZh": "萨尔帕防线",
+"faction": "Finland",
+"kredits": 2
+},
+{
+"name": "50. INFANTRY REGIMENT",
+"count": 3,
+"slug": "50_infantry_regiment_vet",
+"titleZh": "第 50 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "PANTHER A ZIMMERIT",
+"count": 1,
+"slug": "panther_a_zimmerit",
+"titleZh": "豹式坦克 A 型 防磁装甲型",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "UUSIMAA REGIMENT",
+"count": 2,
+"slug": "uusimaa_regiment",
+"titleZh": "新地团",
+"faction": "Finland",
+"kredits": 3
+},
+{
+"name": "BLUE LEGION",
+"count": 2,
+"slug": "blue_legion",
+"titleZh": "蓝色军团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "JÄGER BATTALION 2",
+"count": 1,
+"slug": "jger_battalion_2",
+"titleZh": "第 2 猎兵营",
+"faction": "Finland",
+"kredits": 4
+},
+{
+"name": "THE WHITE DEATH",
+"count": 1,
+"slug": "the_white_death",
+"titleZh": "白色死神",
+"faction": "Finland",
+"kredits": 4
+},
+{
+"name": "PANZER III-J LATE",
+"count": 1,
+"slug": "panzer_iiij_late_vet",
+"titleZh": "三号坦克 J 型 晚期型",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "182. LANDWEHR",
+"count": 1,
+"slug": "182_landwehr_vet",
+"titleZh": "第 182 国土防卫团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "7. SCHÜTZEN",
+"count": 2,
+"slug": "7_schtzen_vet",
+"titleZh": "第 7 步枪兵团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "FW TA 152",
+"count": 2,
+"slug": "fw_ta_152_vet",
+"titleZh": "Ta 152",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "INFANTRY REGIMENT 56",
+"count": 1,
+"slug": "infantry_regiment_56",
+"titleZh": "第 56 步兵团",
+"faction": "Finland",
+"kredits": 5
+},
+{
+"name": "KM TIRPITZ",
+"count": 1,
+"slug": "km_tirpitz",
+"titleZh": "KM 提尔皮茨号",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "169. GRENADIERS",
+"count": 1,
+"slug": "169_grenadiers",
+"titleZh": "第 169 掷弹兵团",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "CROSSFIRE",
+"count": 2,
+"slug": "crossfire",
+"titleZh": "交叉火力",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "PROLONGED SIEGE",
+"count": 2,
+"slug": "prolonged_siege",
+"titleZh": "长久围困",
+"faction": "Finland",
+"kredits": 5
+}
+]
+},
+{
+"id": "36124",
+"slug": "soviet-deck",
+"url": "https://decks.kards.com/decks/36124-soviet-deck",
+"title": "SOVIET DECK ST325#2746",
+"author": "",
+"nations": "SOVIET UNION (27) JAPAN (12)",
+"rating": "0",
+"views": "559",
+"updated": "7 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "37 mm ANTI-AIRCRAFT GUN",
+"count": 2,
+"slug": "37_mm_antiaircraft_gun",
+"titleZh": "37 毫米高射炮",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "RUSH",
+"count": 2,
+"slug": "rush",
+"titleZh": "强袭",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "BLOODY SICKLE",
+"count": 3,
+"slug": "bloody_sickle",
+"titleZh": "血红镰刀",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "33rd RECON",
+"count": 1,
+"slug": "33rd_recon",
+"titleZh": "搜索第三十三联队",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "HEROES OF THE SOVIET UNION",
+"count": 1,
+"slug": "heroes_of_the_soviet_union",
+"titleZh": "苏联英雄",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "456th RIFLE REGIMENT",
+"count": 3,
+"slug": "456th_rifle_regiment",
+"titleZh": "步兵第 456 团",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "SUNRISE DIVISION",
+"count": 2,
+"slug": "sunrise_division",
+"titleZh": "旭兵团",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "TYPE 88 AA GUN",
+"count": 1,
+"slug": "type_88_aa_gun",
+"titleZh": "八八式高射炮",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "TYPE 95 Ha-Go",
+"count": 2,
+"slug": "type_95_hago",
+"titleZh": "九五式轻战车",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "AMPHIBIOUS ASSAULT",
+"count": 2,
+"slug": "amphibious_assault",
+"titleZh": "两栖进攻",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "FROM THE PEOPLE",
+"count": 2,
+"slug": "from_the_people",
+"titleZh": "来自人民",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "SU-76M",
+"count": 2,
+"slug": "su76m",
+"titleZh": "SU-76M",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "216th GUARDS",
+"count": 2,
+"slug": "216th_guards_vet",
+"titleZh": "近卫步兵第 216 团",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "ISLAND DEFENSE",
+"count": 2,
+"slug": "island_defense",
+"titleZh": "岛屿防御",
+"faction": "Japan",
+"kredits": 4
+},
+{
+"name": "T-34 76 PL",
+"count": 2,
+"slug": "t34_76_pl",
+"titleZh": "T-34-76 PL",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "A6M2 ZERO",
+"count": 2,
+"slug": "a6m2_zero",
+"titleZh": "A6M2 零战",
+"faction": "Japan",
+"kredits": 4
+},
+{
+"name": "ARCTIC CONVOY",
+"count": 2,
+"slug": "arctic_convoy",
+"titleZh": "北极护航队",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "SHTURMOVIK Il-2M",
+"count": 2,
+"slug": "shturmovik_il2m",
+"titleZh": "伊尔-2M",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "IL-2M PL",
+"count": 2,
+"slug": "il2m_pl",
+"titleZh": "伊尔-2M PL",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "34th GUARDS",
+"count": 2,
+"slug": "34th_guards",
+"titleZh": "近卫步兵第 34 团",
+"faction": "Soviet",
+"kredits": 7
+}
+]
+},
+{
+"id": "36043",
+"slug": "hypercycle-hyjinks",
+"url": "https://decks.kards.com/decks/36043-hypercycle-hyjinks",
+"title": "HYPERCYCLE HYJINKS Dragonfly_Tower#6257",
+"author": "",
+"nations": "BRITAIN (27) ITALY (12)",
+"rating": "1",
+"views": "444",
+"updated": "8 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "MIDDLESEX REGIMENT",
+"count": 2,
+"slug": "middlesex_regiment",
+"titleZh": "米德尔塞克斯团",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "No. 46 COMMANDO",
+"count": 4,
+"slug": "no_46_commando",
+"titleZh": "第 46 突击队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "AIR STRIPS",
+"count": 1,
+"slug": "air_strips",
+"titleZh": "跑道",
+"faction": "Italy",
+"kredits": 1
+},
+{
+"name": "RM BERSAGLIERE",
+"count": 4,
+"slug": "rm_bersagliere",
+"titleZh": "RM 神射手号",
+"faction": "Italy",
+"kredits": 1
+},
+{
+"name": "2nd WEST AFRICA",
+"count": 4,
+"slug": "2nd_west_africa",
+"titleZh": "第 2 西非旅",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "THE LAND GIRLS",
+"count": 3,
+"slug": "the_land_girls",
+"titleZh": "土地女孩",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "40 ROYAL MARINE",
+"count": 3,
+"slug": "40_royal_marine",
+"titleZh": "第 40 突击队",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "AIR ESCORT",
+"count": 3,
+"slug": "air_escort",
+"titleZh": "空中护航",
+"faction": "Italy",
+"kredits": 2
+},
+{
+"name": "CREEPING BARRAGE",
+"count": 2,
+"slug": "creeping_barrage",
+"titleZh": "徐进弹幕",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "REGIA MARINA",
+"count": 2,
+"slug": "regia_marina",
+"titleZh": "意大利皇家海军",
+"faction": "Italy",
+"kredits": 2
+},
+{
+"name": "TIGER MOTH",
+"count": 2,
+"slug": "tiger_moth",
+"titleZh": "虎蛾",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "YOUR COURAGE",
+"count": 1,
+"slug": "your_courage",
+"titleZh": "你的勇气",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "KING'S AFRICAN RIFLES",
+"count": 2,
+"slug": "kings_african_rifles",
+"titleZh": "英王非洲步枪兵团",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "46th INDIAN BRIGADE",
+"count": 3,
+"slug": "46th_indian_brigade",
+"titleZh": "第 46 印度旅",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "93rd MESSINA",
+"count": 2,
+"slug": "93rd_messina",
+"titleZh": "墨西拿第 93 团",
+"faction": "Italy",
+"kredits": 3
+},
+{
+"name": "METEOR",
+"count": 1,
+"slug": "meteor",
+"titleZh": "流星",
+"faction": "Britain",
+"kredits": 4
+}
+]
+},
+{
+"id": "35792",
+"slug": "hachimans-charge-charge",
+"url": "https://decks.kards.com/decks/35792-hachimans-charge-charge",
+"title": "HACHIMAN’S CHARGE! CHARGE! Col. Winters#2197",
+"author": "",
+"nations": "SOVIET UNION (27) UNITED STATES (12)",
+"rating": "1",
+"views": "1921",
+"updated": "26 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "554th RIFLE REGIMENT",
+"count": 4,
+"slug": "554th_rifle_regiment",
+"titleZh": "步兵第 554 团",
+"faction": "Soviet",
+"kredits": 0
+},
+{
+"name": "3rd MORSKOI PEKHOTY",
+"count": 3,
+"slug": "3rd_morskoi_pekhoty",
+"titleZh": "海军步兵第 3 旅",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "99th KHOLM",
+"count": 3,
+"slug": "99th_kholm",
+"titleZh": "霍尔姆第 99 团",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "FOR FREEDOM",
+"count": 2,
+"slug": "for_freedom",
+"titleZh": "为了自由",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "EXPOSED",
+"count": 1,
+"slug": "exposed",
+"titleZh": "暴露无遗",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "329th ENGINEER BATTALION",
+"count": 1,
+"slug": "329th_engineer_battalion",
+"titleZh": "工兵第 329 营",
+"faction": "Soviet",
+"kredits": 1
+},
+{
+"name": "USS THE SULLIVANS",
+"count": 4,
+"slug": "uss_the_sullivans",
+"titleZh": "USS 沙利文兄弟号",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "511th REGIMENT",
+"count": 2,
+"slug": "511th_regiment_vet",
+"titleZh": "步兵第 511 团",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "216th GUARDS",
+"count": 4,
+"slug": "216th_guards_vet",
+"titleZh": "近卫步兵第 216 团",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "STZ-5 KATYUSHA",
+"count": 2,
+"slug": "stz5_katyusha",
+"titleZh": "STZ-5 喀秋莎",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "SOVIET MILITARY RESEARCH",
+"count": 1,
+"slug": "soviet_military_research",
+"titleZh": "苏联军事研发",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "55th RIFLES",
+"count": 1,
+"slug": "55th_rifles",
+"titleZh": "步兵第 55 团",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "ILYUSHIN IL-10",
+"count": 1,
+"slug": "ilyushin_il10",
+"titleZh": "伊尔-10",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "SEAHAWK",
+"count": 1,
+"slug": "seahawk",
+"titleZh": "SC 海鹰",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "GRUMMAN GOOSE",
+"count": 1,
+"slug": "grumman_goose",
+"titleZh": "G-21 鹅式",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "336th GUARDS NAVAL",
+"count": 1,
+"slug": "336th_guards_naval",
+"titleZh": "近卫海军步兵第 336 旅",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "SU-100",
+"count": 1,
+"slug": "su100",
+"titleZh": "SU-100",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "BY THE SWORD",
+"count": 1,
+"slug": "by_the_sword",
+"titleZh": "以剑之名",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "15th ENGINEERS",
+"count": 2,
+"slug": "15th_engineers",
+"titleZh": "第 15 工兵营",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "116th INFANTRY REGIMENT",
+"count": 2,
+"slug": "116th_infantry_regiment",
+"titleZh": "第 116 步兵团",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "THE PEOPLE'S ARMY",
+"count": 1,
+"slug": "the_peoples_army",
+"titleZh": "人民军",
+"faction": "Soviet",
+"kredits": 6
+}
+]
+},
+{
+"id": "36193",
+"slug": "money-rush",
+"url": "https://decks.kards.com/decks/36193-money-rush",
+"title": "MONEY RUSH Hertz#6664",
+"author": "",
+"nations": "UNITED STATES (30) ANZAC (9)",
+"rating": "1",
+"views": "75",
+"updated": "about 21 hours ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "A FEW GOOD MEN",
+"count": 1,
+"slug": "a_few_good_men",
+"titleZh": "好人寥寥",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "12th INFANTRY REGIMENT",
+"count": 1,
+"slug": "12th_infantry_regiment",
+"titleZh": "第 12 步兵团",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "THE WAR MACHINE",
+"count": 4,
+"slug": "the_war_machine",
+"titleZh": "战争机器",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "OVERCAST",
+"count": 4,
+"slug": "overcast",
+"titleZh": "阴云密布",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "NZANS",
+"count": 3,
+"slug": "nzans",
+"titleZh": "新西兰陆军护理队",
+"faction": "Anzac",
+"kredits": 3
+},
+{
+"name": "104th INFANTRY REGIMENT",
+"count": 4,
+"slug": "104th_infantry_regiment",
+"titleZh": "第 104 步兵团",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "14th BRIGADE NZ",
+"count": 4,
+"slug": "14th_brigade_nz",
+"titleZh": "新西兰第 14 旅",
+"faction": "Anzac",
+"kredits": 4
+},
+{
+"name": "106th QUARTERMASTERS",
+"count": 2,
+"slug": "106th_quartermasters",
+"titleZh": "第 106 军需连",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "STARS & STRIPES",
+"count": 2,
+"slug": "stars_stripes",
+"titleZh": "星条旗",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "WAR BONDS",
+"count": 3,
+"slug": "war_bonds",
+"titleZh": "战争债券",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "TROPIC LIGHTNING",
+"count": 1,
+"slug": "tropic_lightning_vet",
+"titleZh": "热带闪电师",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "15th ENGINEERS",
+"count": 2,
+"slug": "15th_engineers",
+"titleZh": "第 15 工兵营",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "P-51 MUSTANG",
+"count": 3,
+"slug": "p51_mustang",
+"titleZh": "P-51 野马",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "A-24 BANSHEE",
+"count": 2,
+"slug": "a24_banshee",
+"titleZh": "A-24 女妖",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "STRATEGIC BOMBING",
+"count": 1,
+"slug": "strategic_bombing",
+"titleZh": "战略轰炸",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "THE ANZAC SPIRIT",
+"count": 2,
+"slug": "the_anzac_spirit",
+"titleZh": "澳新军团精神",
+"faction": "Anzac",
+"kredits": 8
+}
+]
+},
+{
+"id": "36192",
+"slug": "redeploy-loop",
+"url": "https://decks.kards.com/decks/36192-redeploy-loop",
+"title": "REDEPLOY LOOP Firewind#4197",
+"author": "",
+"nations": "GERMANY (30) ANZAC (9)",
+"rating": "1",
+"views": "65",
+"updated": "about 1 hour ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "ARADO AR 196",
+"count": 2,
+"slug": "arado_ar_196",
+"titleZh": "Ar 196",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "158. NACHSCHUB",
+"count": 1,
+"slug": "158_nachschub",
+"titleZh": "第 158 补给营",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "DINGO",
+"count": 2,
+"slug": "dingo",
+"titleZh": "丁格犬侦察车",
+"faction": "Anzac",
+"kredits": 1
+},
+{
+"name": "TACTICAL RETREAT",
+"count": 2,
+"slug": "tactical_retreat",
+"titleZh": "暂避锋芒",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "TASK FORCE 44",
+"count": 3,
+"slug": "task_force_44",
+"titleZh": "第 44 特混舰队",
+"faction": "Anzac",
+"kredits": 2
+},
+{
+"name": "27. FÜSILIERS",
+"count": 3,
+"slug": "27_fsiliers",
+"titleZh": "第 27 燧发枪兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "74. PANZERGRENADIER",
+"count": 4,
+"slug": "74_panzergrenadier",
+"titleZh": "第 74 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "957. VOLKSGRENADIER",
+"count": 2,
+"slug": "957_volksgrenadier",
+"titleZh": "第 957 国民掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "SHIFTING ATTACK",
+"count": 1,
+"slug": "shifting_attack",
+"titleZh": "转变攻击",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "PANTHER A ZIMMERIT",
+"count": 1,
+"slug": "panther_a_zimmerit",
+"titleZh": "豹式坦克 A 型 防磁装甲型",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "RAAF WALRUS",
+"count": 2,
+"slug": "raaf_walrus_vet",
+"titleZh": "RAAF 海象",
+"faction": "Anzac",
+"kredits": 3
+},
+{
+"name": "DORNIER DO 17Z",
+"count": 2,
+"slug": "dornier_do_17z",
+"titleZh": "Do 17 Z",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "4. FALLSCHIRMJÄGER",
+"count": 1,
+"slug": "4_fallschirmjger",
+"titleZh": "第 4 空降猎兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "REICH RESEARCH",
+"count": 1,
+"slug": "reich_research",
+"titleZh": "德意志帝国研发",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "NIGHT ATTACK",
+"count": 2,
+"slug": "night_attack",
+"titleZh": "夜间攻击",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "40. PANZERGRENADIER",
+"count": 2,
+"slug": "40_panzergrenadier",
+"titleZh": "第 40 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "SALAMANDER",
+"count": 1,
+"slug": "salamander",
+"titleZh": "He 162 蝾螈",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "WINDHUND DIVISION",
+"count": 1,
+"slug": "windhund_division",
+"titleZh": "灰猎犬师",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "FW 190 JAGDBOMBER",
+"count": 1,
+"slug": "fw_190_jagdbomber",
+"titleZh": "Fw 190 A-3/U3",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "RNZAF KITTYHAWK",
+"count": 2,
+"slug": "rnzaf_kittyhawk",
+"titleZh": "RNZAF 小鹰",
+"faction": "Anzac",
+"kredits": 5
+},
+{
+"name": "HENSCHEL HS 129",
+"count": 2,
+"slug": "henschel_hs_129",
+"titleZh": "Hs 129",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "ACE OF SPADES",
+"count": 1,
+"slug": "ace_of_spades_vet",
+"titleZh": "黑桃 A 师",
+"faction": "Germany",
+"kredits": 6
+}
+]
+},
+{
+"id": "36145",
+"slug": "pilot-escape-fm",
+"url": "https://decks.kards.com/decks/36145-pilot-escape-fm",
+"title": "PILOT ESCAPE FM JustBore#3621",
+"author": "",
+"nations": "BRITAIN (31) POLAND (8)",
+"rating": "1",
+"views": "200",
+"updated": "5 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "MONTY",
+"count": 1,
+"slug": "monty",
+"titleZh": "蒙哥马利",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "DILEMMA",
+"count": 2,
+"slug": "dilemma",
+"titleZh": "两难困境",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "MIDDLESEX REGIMENT",
+"count": 2,
+"slug": "middlesex_regiment",
+"titleZh": "米德尔塞克斯团",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "POUND",
+"count": 3,
+"slug": "pound",
+"titleZh": "重击",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "CHAIN HOME",
+"count": 2,
+"slug": "chain_home",
+"titleZh": "本土链",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "CHESHIRE REGIMENT",
+"count": 3,
+"slug": "cheshire_regiment",
+"titleZh": "柴郡团",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "PILOT ESCAPE",
+"count": 3,
+"slug": "pilot_escape",
+"titleZh": "异乡之翼",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "THE LAND GIRLS",
+"count": 3,
+"slug": "the_land_girls",
+"titleZh": "土地女孩",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "ULTRA",
+"count": 1,
+"slug": "ultra",
+"titleZh": "ULTRA",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "DESERT DUST",
+"count": 1,
+"slug": "desert_dust",
+"titleZh": "沙尘满目",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "DANUTA",
+"count": 2,
+"slug": "danuta",
+"titleZh": "达努塔装甲列车",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "MI5",
+"count": 2,
+"slug": "mi5",
+"titleZh": "军情五处",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "THE ROCK OF GIBRALTAR",
+"count": 1,
+"slug": "the_rock_of_gibraltar",
+"titleZh": "直布罗陀巨岩",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "RAF MUSTANG",
+"count": 1,
+"slug": "raf_mustang",
+"titleZh": "RAF 野马",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "FORWARD OBSERVERS",
+"count": 2,
+"slug": "forward_observers",
+"titleZh": "前进观察员",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "MOSQUITO B Mk IV",
+"count": 2,
+"slug": "mosquito_b_mk_iv",
+"titleZh": "蚊式 B Mk IV",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "3rd CARPATHIAN",
+"count": 2,
+"slug": "3rd_carpathian",
+"titleZh": "喀尔巴阡第 3 步兵营",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "UPRISING",
+"count": 1,
+"slug": "uprising",
+"titleZh": "起义",
+"faction": "Poland",
+"kredits": 5
+},
+{
+"name": "SLASHERS",
+"count": 2,
+"slug": "slashers",
+"titleZh": "砍杀者团",
+"faction": "Britain",
+"kredits": 5
+},
+{
+"name": "WAVE AFTER WAVE",
+"count": 1,
+"slug": "wave_after_wave",
+"titleZh": "高潮迭起",
+"faction": "Britain",
+"kredits": 6
+},
+{
+"name": "AREA BOMBARDMENT",
+"count": 1,
+"slug": "area_bombardment",
+"titleZh": "区域轰炸",
+"faction": "Britain",
+"kredits": 6
+},
+{
+"name": "MANCHESTER IA",
+"count": 1,
+"slug": "manchester_ia",
+"titleZh": "曼彻斯特 Mk Ia",
+"faction": "Britain",
+"kredits": 7
+}
+]
+},
+{
+"id": "36123",
+"slug": "nazipoland",
+"url": "https://decks.kards.com/decks/36123-nazipoland",
+"title": "NAZI+POLAND losmi23#4083",
+"author": "",
+"nations": "GERMANY (29) POLAND (10)",
+"rating": "1",
+"views": "156",
+"updated": "7 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "SUPPRESSION",
+"count": 2,
+"slug": "suppression",
+"titleZh": "抑制",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "ORP ORZEŁ",
+"count": 1,
+"slug": "orp_orze",
+"titleZh": "ORP 鹰号",
+"faction": "Poland",
+"kredits": 1
+},
+{
+"name": "PANZER I-A",
+"count": 1,
+"slug": "panzer_ia",
+"titleZh": "一号坦克 A 型",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "FAST HEINZ",
+"count": 1,
+"slug": "fast_heinz",
+"titleZh": "古德里安",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "ARADO AR 196",
+"count": 2,
+"slug": "arado_ar_196",
+"titleZh": "Ar 196",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "ANDERS' ARMY",
+"count": 1,
+"slug": "anders_army",
+"titleZh": "安德斯军团",
+"faction": "Poland",
+"kredits": 1
+},
+{
+"name": "18. INFANTRY REGIMENT",
+"count": 1,
+"slug": "18_infantry_regiment",
+"titleZh": "第 18 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "30. INFANTRY REGIMENT",
+"count": 1,
+"slug": "30_infantry_regiment",
+"titleZh": "第 30 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "158. NACHSCHUB",
+"count": 1,
+"slug": "158_nachschub",
+"titleZh": "第 158 补给营",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "12th UŁAN",
+"count": 1,
+"slug": "12th_uan",
+"titleZh": "第 12 乌兰骑兵团",
+"faction": "Poland",
+"kredits": 1
+},
+{
+"name": "STRETCH THE LINE",
+"count": 1,
+"slug": "stretch_the_line",
+"titleZh": "延长战线",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "SHIFTING ATTACK",
+"count": 1,
+"slug": "shifting_attack",
+"titleZh": "转变攻击",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "PUNISH",
+"count": 1,
+"slug": "punish",
+"titleZh": "严惩",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "PILOT ESCAPE",
+"count": 1,
+"slug": "pilot_escape",
+"titleZh": "异乡之翼",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "PANZER 35(t)",
+"count": 2,
+"slug": "panzer_35t",
+"titleZh": "35(t) 坦克",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "KATZMANN REGIMENT",
+"count": 1,
+"slug": "katzmann_regiment",
+"titleZh": "卡茨曼团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "HEL",
+"count": 1,
+"slug": "hel",
+"titleZh": "海尔要塞",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "HEINKEL HE 115",
+"count": 1,
+"slug": "heinkel_he_115",
+"titleZh": "He 115",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "CONQUEST",
+"count": 1,
+"slug": "conquest",
+"titleZh": "征服",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "AFRIKA KORPS",
+"count": 1,
+"slug": "afrika_korps",
+"titleZh": "非洲军团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "BERGMANN BATTALION",
+"count": 1,
+"slug": "bergmann_battalion",
+"titleZh": "山地人营",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "96. INFANTRY REGIMENT",
+"count": 1,
+"slug": "96_infantry_regiment",
+"titleZh": "第 96 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "957. VOLKSGRENADIER",
+"count": 1,
+"slug": "957_volksgrenadier",
+"titleZh": "第 957 国民掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "74. PANZERGRENADIER",
+"count": 1,
+"slug": "74_panzergrenadier",
+"titleZh": "第 74 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "62. INFANTRY REGIMENT",
+"count": 1,
+"slug": "62_infantry_regiment",
+"titleZh": "第 62 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "50. INFANTRY REGIMENT",
+"count": 1,
+"slug": "50_infantry_regiment_vet",
+"titleZh": "第 50 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "36. KRADSCHÜTZEN",
+"count": 1,
+"slug": "36_kradschtzen",
+"titleZh": "第 36 摩托化步兵营",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "28th INFANTRY REGIMENT",
+"count": 2,
+"slug": "28th_infantry_regiment",
+"titleZh": "第 28 步兵团",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "22. INFANTRY REGIMENT",
+"count": 1,
+"slug": "22_infantry_regiment",
+"titleZh": "第 22 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "27. FÜSILIERS",
+"count": 1,
+"slug": "27_fsiliers",
+"titleZh": "第 27 燧发枪兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "1097. VOLKSGRENADIER",
+"count": 1,
+"slug": "1097_volksgrenadier",
+"titleZh": "第 1097 国民掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "3. PANZERGRENADIER",
+"count": 1,
+"slug": "3_panzergrenadier",
+"titleZh": "第 3 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "342. FÜSILIERS",
+"count": 1,
+"slug": "342_fsiliers",
+"titleZh": "第 342 燧发枪兵营",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "14. PANZERGRENADIER",
+"count": 1,
+"slug": "14_panzergrenadier_vet",
+"titleZh": "第 14 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "24th UŁAN",
+"count": 1,
+"slug": "24th_uan",
+"titleZh": "第 24 乌兰骑兵团",
+"faction": "Poland",
+"kredits": 3
+}
+]
+},
+{
+"id": "36096",
+"slug": "informats-lounge",
+"url": "https://decks.kards.com/decks/36096-informats-lounge",
+"title": "INFORMATS LOUNGE Dragonfly_Tower#6257",
+"author": "",
+"nations": "BRITAIN (27) POLAND (12)",
+"rating": "1",
+"views": "206",
+"updated": "8 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "UNIVERSAL CARRIER",
+"count": 1,
+"slug": "universal_carrier",
+"titleZh": "通用载具",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "GLADIATOR Mk I",
+"count": 2,
+"slug": "gladiator_mk_i",
+"titleZh": "角斗士 Mk I",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "PROTECTED CONVOY",
+"count": 4,
+"slug": "protected_convoy",
+"titleZh": "护送航运",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "No. 46 COMMANDO",
+"count": 4,
+"slug": "no_46_commando",
+"titleZh": "第 46 突击队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "OXFORD",
+"count": 1,
+"slug": "oxford",
+"titleZh": "牛津",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "7th SCOTTISH BORDERERS",
+"count": 3,
+"slug": "7th_scottish_borderers",
+"titleZh": "苏格兰边民团第 7 营",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "LOVAT SCOUTS",
+"count": 3,
+"slug": "lovat_scouts",
+"titleZh": "洛瓦特侦察兵团",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "STRETCH THE LINE",
+"count": 2,
+"slug": "stretch_the_line",
+"titleZh": "延长战线",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "THE RANGERS",
+"count": 1,
+"slug": "the_rangers",
+"titleZh": "游骑兵营",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "LUBLIN R-XIII",
+"count": 3,
+"slug": "lublin_rxiii",
+"titleZh": "卢布林 R-XIII",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "PLAN WEST",
+"count": 4,
+"slug": "plan_west",
+"titleZh": "西线计划",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "SUNDERLAND Mk V",
+"count": 1,
+"slug": "sunderland_mk_v",
+"titleZh": "桑德兰 Mk V",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "16th TARNOW REGIMENT",
+"count": 2,
+"slug": "16th_tarnow_regiment",
+"titleZh": "塔尔努夫第 16 步兵团",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "HMS BELFAST",
+"count": 2,
+"slug": "hms_belfast",
+"titleZh": "HMS 贝尔法斯特号",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "RESCUE MISSION",
+"count": 2,
+"slug": "rescue_mission",
+"titleZh": "营救任务",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "ROYAL WEST KENTS",
+"count": 3,
+"slug": "royal_west_kents",
+"titleZh": "皇家西肯特郡团",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "UPRISING",
+"count": 1,
+"slug": "uprising",
+"titleZh": "起义",
+"faction": "Poland",
+"kredits": 5
+}
+]
+},
+{
+"id": "36094",
+"slug": "german-blitzkrieg",
+"url": "https://decks.kards.com/decks/36094-german-blitzkrieg",
+"title": "GERMAN BLITZKRIEG Franatic#4795",
+"author": "",
+"nations": "GERMANY (37) FINLAND (2)",
+"rating": "1",
+"views": "230",
+"updated": "9 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "CARELESS TALK",
+"count": 2,
+"slug": "careless_talk",
+"titleZh": "无心漫谈",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "102. GRENADIER",
+"count": 1,
+"slug": "102_grenadier_vet",
+"titleZh": "第 102 掷弹兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "18. INFANTRY REGIMENT",
+"count": 1,
+"slug": "18_infantry_regiment",
+"titleZh": "第 18 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "PANZER II-C",
+"count": 1,
+"slug": "panzer_iic",
+"titleZh": "二号坦克 C 型",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "PANZER II-A",
+"count": 1,
+"slug": "panzer_iia",
+"titleZh": "二号坦克 A 型",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "1. INFANTRY REGIMENT",
+"count": 1,
+"slug": "1_infantry_regiment",
+"titleZh": "第 1 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "COMBINED ARMS",
+"count": 1,
+"slug": "combined_arms",
+"titleZh": "协同作战",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "957. VOLKSGRENADIER",
+"count": 1,
+"slug": "957_volksgrenadier",
+"titleZh": "第 957 国民掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "BERGMANN BATTALION",
+"count": 1,
+"slug": "bergmann_battalion",
+"titleZh": "山地人营",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "96. INFANTRY REGIMENT",
+"count": 1,
+"slug": "96_infantry_regiment",
+"titleZh": "第 96 步兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "FRIENDLY FIRE",
+"count": 1,
+"slug": "friendly_fire",
+"titleZh": "误伤",
+"faction": "Finland",
+"kredits": 2
+},
+{
+"name": "PAK 36 FI",
+"count": 1,
+"slug": "pak_36_fi",
+"titleZh": "Pak 36 反坦克炮 FI",
+"faction": "Finland",
+"kredits": 2
+},
+{
+"name": "PANZER 35(t)",
+"count": 1,
+"slug": "panzer_35t",
+"titleZh": "35(t) 坦克",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "59. PANZERGRENADIER",
+"count": 1,
+"slug": "59_panzergrenadier",
+"titleZh": "第 59 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "SUDDEN STRIKE",
+"count": 1,
+"slug": "sudden_strike",
+"titleZh": "突然袭击",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "JOINT OPERATION",
+"count": 1,
+"slug": "joint_operation",
+"titleZh": "联合行动",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "BLITZKRIEG",
+"count": 2,
+"slug": "blitzkrieg",
+"titleZh": "闪电战",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "304. PANZERGRENADIER",
+"count": 1,
+"slug": "304_panzergrenadier",
+"titleZh": "第 304 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "14. PANZERGRENADIER",
+"count": 1,
+"slug": "14_panzergrenadier_vet",
+"titleZh": "第 14 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "PANZER III-L",
+"count": 1,
+"slug": "panzer_iiil",
+"titleZh": "三号坦克 L 型",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "NEBELWERFER 42",
+"count": 1,
+"slug": "nebelwerfer_42",
+"titleZh": "喷烟者 42 型",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "TACTICAL STRIKE",
+"count": 1,
+"slug": "tactical_strike",
+"titleZh": "战术打击",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "ENCIRCLEMENT",
+"count": 1,
+"slug": "encirclement",
+"titleZh": "包围",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "SECOND FRONT",
+"count": 1,
+"slug": "second_front",
+"titleZh": "第二战线",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "113. SCHÜTZEN",
+"count": 1,
+"slug": "113_schtzen",
+"titleZh": "第 113 步枪兵团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "BF 109E-7 TROP",
+"count": 1,
+"slug": "bf_109e7_trop",
+"titleZh": "Bf 109 E-7 热带型",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "PANZER III-J",
+"count": 1,
+"slug": "panzer_iiij",
+"titleZh": "三号坦克 J 型",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "JU 87 B STUKA",
+"count": 1,
+"slug": "ju_87_b_stuka",
+"titleZh": "Ju 87 B 斯图卡",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "ENIGMA",
+"count": 1,
+"slug": "enigma",
+"titleZh": "恩尼格玛",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "92. INFANTRY REGIMENT",
+"count": 1,
+"slug": "92_infantry_regiment",
+"titleZh": "第 92 步兵团",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "ENTRAPMENT",
+"count": 1,
+"slug": "entrapment",
+"titleZh": "圈套",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "HEINKEL HE 219",
+"count": 1,
+"slug": "heinkel_he_219",
+"titleZh": "He 219 夜枭",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "10.5 cm leFH",
+"count": 1,
+"slug": "10_5_cm_lefh",
+"titleZh": "105 毫米轻型榴弹炮",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "FW 190 A",
+"count": 1,
+"slug": "fw_190_a",
+"titleZh": "Fw 190 A 百舌鸟",
+"faction": "Germany",
+"kredits": 6
+},
+{
+"name": "88 mm FLAK",
+"count": 1,
+"slug": "88_mm_flak",
+"titleZh": "88 毫米高射炮",
+"faction": "Germany",
+"kredits": 6
+},
+{
+"name": "KRIEGSMARINE",
+"count": 1,
+"slug": "kriegsmarine",
+"titleZh": "战争海军",
+"faction": "Germany",
+"kredits": 7
+},
+{
+"name": "TIGER I-H",
+"count": 1,
+"slug": "tiger_ih",
+"titleZh": "虎式坦克 H 型",
+"faction": "Germany",
+"kredits": 8
+}
+]
+},
+{
+"id": "35791",
+"slug": "where-is-it-from-british-italian-midrange",
+"url": "https://decks.kards.com/decks/35791-where-is-it-from-british-italian-midrange",
+"title": "WHERE IS IT FROM (BRITISH-ITALIAN MIDRANGE) Имя#1512",
+"author": "",
+"nations": "BRITAIN (27) ITALY (12)",
+"rating": "-1",
+"views": "1146",
+"updated": "26 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "85 PIONEER COMPANY",
+"count": 1,
+"slug": "85_pioneer_company",
+"titleZh": "第 85 先锋连",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "AIR STRIPS",
+"count": 1,
+"slug": "air_strips",
+"titleZh": "跑道",
+"faction": "Italy",
+"kredits": 1
+},
+{
+"name": "UNIVERSAL CARRIER",
+"count": 1,
+"slug": "universal_carrier",
+"titleZh": "通用载具",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "COLOSSUS",
+"count": 2,
+"slug": "colossus",
+"titleZh": "巨人计算机",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "MIDDLESEX REGIMENT",
+"count": 2,
+"slug": "middlesex_regiment",
+"titleZh": "米德尔塞克斯团",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "PAMS",
+"count": 2,
+"slug": "pams",
+"titleZh": "警察辅助信使队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "2nd WEST AFRICA",
+"count": 2,
+"slug": "2nd_west_africa",
+"titleZh": "第 2 西非旅",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "RM BERSAGLIERE",
+"count": 2,
+"slug": "rm_bersagliere",
+"titleZh": "RM 神射手号",
+"faction": "Italy",
+"kredits": 1
+},
+{
+"name": "No. 46 COMMANDO",
+"count": 3,
+"slug": "no_46_commando",
+"titleZh": "第 46 突击队",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "MONTY",
+"count": 1,
+"slug": "monty",
+"titleZh": "蒙哥马利",
+"faction": "Britain",
+"kredits": 1
+},
+{
+"name": "BPF",
+"count": 1,
+"slug": "bpf",
+"titleZh": "英国太平洋舰队",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "PLANNED ATTACK",
+"count": 2,
+"slug": "planned_attack",
+"titleZh": "预定攻势",
+"faction": "Britain",
+"kredits": 2
+},
+{
+"name": "REGIA MARINA",
+"count": 2,
+"slug": "regia_marina",
+"titleZh": "意大利皇家海军",
+"faction": "Italy",
+"kredits": 2
+},
+{
+"name": "9th BERSAGLIERI",
+"count": 1,
+"slug": "9th_bersaglieri",
+"titleZh": "第 9 神射手团",
+"faction": "Italy",
+"kredits": 3
+},
+{
+"name": "SEAC",
+"count": 1,
+"slug": "seac",
+"titleZh": "东南亚司令部",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "46th INDIAN BRIGADE",
+"count": 2,
+"slug": "46th_indian_brigade",
+"titleZh": "第 46 印度旅",
+"faction": "Britain",
+"kredits": 3
+},
+{
+"name": "93rd MESSINA",
+"count": 2,
+"slug": "93rd_messina",
+"titleZh": "墨西拿第 93 团",
+"faction": "Italy",
+"kredits": 3
+},
+{
+"name": "FORWARD OBSERVERS",
+"count": 1,
+"slug": "forward_observers",
+"titleZh": "前进观察员",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "MOSQUITO B Mk IV",
+"count": 1,
+"slug": "mosquito_b_mk_iv",
+"titleZh": "蚊式 B Mk IV",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "4th ALPINI REGIMENT",
+"count": 2,
+"slug": "4th_alpini_regiment",
+"titleZh": "第 4 山地团",
+"faction": "Italy",
+"kredits": 4
+},
+{
+"name": "5th BERSAGLIERI",
+"count": 2,
+"slug": "5th_bersaglieri",
+"titleZh": "第 5 神射手团",
+"faction": "Italy",
+"kredits": 4
+},
+{
+"name": "THE TIGERS",
+"count": 3,
+"slug": "the_tigers",
+"titleZh": "老虎团",
+"faction": "Britain",
+"kredits": 4
+},
+{
+"name": "AREA BOMBARDMENT",
+"count": 2,
+"slug": "area_bombardment",
+"titleZh": "区域轰炸",
+"faction": "Britain",
+"kredits": 6
+}
+]
+},
+{
+"id": "35671",
+"slug": "otk",
+"url": "https://decks.kards.com/decks/35671-otk",
+"title": "日美跳博（OTK） 理塘然日卡探员-仃真#3372",
+"author": "",
+"nations": "JAPAN (28) UNITED STATES (11)",
+"rating": "0",
+"views": "1540",
+"updated": "about 1 month ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "DEADLY DUTY",
+"count": 3,
+"slug": "deadly_duty",
+"titleZh": "极限使命",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "AIR, LAND & SEA",
+"count": 3,
+"slug": "air_land_sea",
+"titleZh": "海陆空",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "SHINYO MOTORBOATS",
+"count": 2,
+"slug": "shinyo_motorboats",
+"titleZh": "震洋特攻摩托艇",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "THE WAR MACHINE",
+"count": 4,
+"slug": "the_war_machine",
+"titleZh": "战争机器",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "OVERCAST",
+"count": 4,
+"slug": "overcast",
+"titleZh": "阴云密布",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "COMMIT THE RESERVES",
+"count": 2,
+"slug": "commit_the_reserves",
+"titleZh": "穷兵黩武",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "DESPERATE MEASURES",
+"count": 1,
+"slug": "desperate_measures",
+"titleZh": "亡命之计",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "10th RECON",
+"count": 1,
+"slug": "10th_recon",
+"titleZh": "搜索第十联队",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "IMPERIAL RESEARCH",
+"count": 1,
+"slug": "imperial_research",
+"titleZh": "帝国研发",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "40th CAVALRY REGIMENT",
+"count": 2,
+"slug": "40th_cavalry_regiment",
+"titleZh": "骑兵第四十联队",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "144th INFANTRY REGIMENT",
+"count": 2,
+"slug": "144th_infantry_regiment",
+"titleZh": "步兵第百四十四联队",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "114th INFANTRY REGIMENT",
+"count": 1,
+"slug": "114th_infantry_regiment",
+"titleZh": "步兵第百十四联队",
+"faction": "Japan",
+"kredits": 4
+},
+{
+"name": "ONE ROOF",
+"count": 3,
+"slug": "one_roof",
+"titleZh": "虚妄之梦",
+"faction": "Japan",
+"kredits": 4
+},
+{
+"name": "ISLAND DEFENSE",
+"count": 4,
+"slug": "island_defense",
+"titleZh": "岛屿防御",
+"faction": "Japan",
+"kredits": 4
+},
+{
+"name": "WAR BONDS",
+"count": 3,
+"slug": "war_bonds",
+"titleZh": "战争债券",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "BANZAI",
+"count": 1,
+"slug": "banzai",
+"titleZh": "万岁冲锋",
+"faction": "Japan",
+"kredits": 6
+},
+{
+"name": "TO THE LAST MAN",
+"count": 1,
+"slug": "to_the_last_man",
+"titleZh": "至死方休",
+"faction": "Japan",
+"kredits": 10
+},
+{
+"name": "LAST DITCH FORCE",
+"count": 1,
+"slug": "last_ditch_force",
+"titleZh": "最后一搏",
+"faction": "Japan",
+"kredits": 10
+}
+]
+},
+{
+"id": "35347",
+"slug": "gerus-midrange-control",
+"url": "https://decks.kards.com/decks/35347-gerus-midrange-control",
+"title": "GER/US MID-RANGE CONTROL nam#1297",
+"author": "",
+"nations": "GERMANY (27) UNITED STATES (12)",
+"rating": "2",
+"views": "1487",
+"updated": "about 1 month ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "Sd Kfz 250/9",
+"count": 2,
+"slug": "sd_kfz_2509",
+"titleZh": "Sd Kfz 250/9",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "158. NACHSCHUB",
+"count": 1,
+"slug": "158_nachschub",
+"titleZh": "第 158 补给营",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "DUCK",
+"count": 2,
+"slug": "duck",
+"titleZh": "J2F 鸭式",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "CLAIM OBJECTIVE",
+"count": 2,
+"slug": "claim_objective",
+"titleZh": "夺取目标",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "SHIFTING ATTACK",
+"count": 1,
+"slug": "shifting_attack",
+"titleZh": "转变攻击",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "AFRIKA KORPS",
+"count": 1,
+"slug": "afrika_korps",
+"titleZh": "非洲军团",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "CONQUEST",
+"count": 1,
+"slug": "conquest",
+"titleZh": "征服",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "OVERCAST",
+"count": 2,
+"slug": "overcast",
+"titleZh": "阴云密布",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "AIR COVER",
+"count": 2,
+"slug": "air_cover",
+"titleZh": "空中掩护",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "REICH RESEARCH",
+"count": 1,
+"slug": "reich_research",
+"titleZh": "德意志帝国研发",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "BLUE LEGION",
+"count": 2,
+"slug": "blue_legion",
+"titleZh": "蓝色军团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "123s",
+"count": 2,
+"slug": "123s",
+"titleZh": "第 123 步兵团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "ENCIRCLEMENT",
+"count": 2,
+"slug": "encirclement",
+"titleZh": "包围",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "3. PANZERGRENADIER",
+"count": 2,
+"slug": "3_panzergrenadier",
+"titleZh": "第 3 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "182. LANDWEHR",
+"count": 1,
+"slug": "182_landwehr_vet",
+"titleZh": "第 182 国土防卫团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "FW TA 152",
+"count": 2,
+"slug": "fw_ta_152_vet",
+"titleZh": "Ta 152",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "WINDHUND DIVISION",
+"count": 1,
+"slug": "windhund_division",
+"titleZh": "灰猎犬师",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "KM TIRPITZ",
+"count": 1,
+"slug": "km_tirpitz",
+"titleZh": "KM 提尔皮茨号",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "110. PANZERGRENADIER",
+"count": 1,
+"slug": "110_panzergrenadier",
+"titleZh": "第 110 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "15th ENGINEERS",
+"count": 2,
+"slug": "15th_engineers",
+"titleZh": "第 15 工兵营",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "USS YORKTOWN",
+"count": 2,
+"slug": "uss_yorktown",
+"titleZh": "USS 约克城号",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "CAPITULATION",
+"count": 1,
+"slug": "capitulation",
+"titleZh": "一触即溃",
+"faction": "Germany",
+"kredits": 9
+},
+{
+"name": "ME 262A SCHWALBE",
+"count": 1,
+"slug": "me_262a_schwalbe",
+"titleZh": "Me 262 A 飞燕",
+"faction": "Germany",
+"kredits": 9
+},
+{
+"name": "LEOPOLD",
+"count": 1,
+"slug": "leopold",
+"titleZh": "利奥波德",
+"faction": "Germany",
+"kredits": 10
+},
+{
+"name": "KM BISMARCK",
+"count": 1,
+"slug": "km_bismarck",
+"titleZh": "KM 俾斯麦号",
+"faction": "Germany",
+"kredits": 10
+},
+{
+"name": "MAUS",
+"count": 1,
+"slug": "maus",
+"titleZh": "鼠式坦克",
+"faction": "Germany",
+"kredits": 12
+},
+{
+"name": "KING TIGER",
+"count": 1,
+"slug": "king_tiger",
+"titleZh": "虎王坦克",
+"faction": "Germany",
+"kredits": 12
+}
+]
+},
+{
+"id": "35819",
+"slug": "usaf-hellcat",
+"url": "https://decks.kards.com/decks/35819-usaf-hellcat",
+"title": "USAF HELLCAT Firewind#4197",
+"author": "",
+"nations": "UNITED STATES (27) POLAND (12)",
+"rating": "2",
+"views": "679",
+"updated": "21 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "DURESS",
+"count": 2,
+"slug": "duress",
+"titleZh": "胁迫",
+"faction": "USA",
+"kredits": 0
+},
+{
+"name": "ENEMY SPOTTED",
+"count": 1,
+"slug": "enemy_spotted",
+"titleZh": "发现敌人",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "FOR FREEDOM",
+"count": 2,
+"slug": "for_freedom",
+"titleZh": "为了自由",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "LAND OF THE FREE",
+"count": 3,
+"slug": "land_of_the_free",
+"titleZh": "自由之地",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "PATTON",
+"count": 1,
+"slug": "patton",
+"titleZh": "巴顿",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "PILOT ESCAPE",
+"count": 3,
+"slug": "pilot_escape",
+"titleZh": "异乡之翼",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "ROMANIAN BRIDGEHEAD",
+"count": 2,
+"slug": "romanian_bridgehead",
+"titleZh": "罗马尼亚桥头堡",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "USAAF",
+"count": 1,
+"slug": "usaaf",
+"titleZh": "美国陆军航空队",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "USS THE SULLIVANS",
+"count": 3,
+"slug": "uss_the_sullivans",
+"titleZh": "USS 沙利文兄弟号",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "DANUTA",
+"count": 2,
+"slug": "danuta",
+"titleZh": "达努塔装甲列车",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "F6F-5 HELLCAT",
+"count": 3,
+"slug": "f6f5_hellcat",
+"titleZh": "F6F-5 地狱猫",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "FIFTH OHIO",
+"count": 1,
+"slug": "fifth_ohio",
+"titleZh": "俄亥俄州第 5 步兵团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "USS MISSOURI",
+"count": 1,
+"slug": "uss_missouri",
+"titleZh": "USS 密苏里号",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "US MILITARY RESEARCH",
+"count": 1,
+"slug": "us_military_research",
+"titleZh": "美国军事研发",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "3rd CARPATHIAN",
+"count": 3,
+"slug": "3rd_carpathian",
+"titleZh": "喀尔巴阡第 3 步兵营",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "SURGING POWER",
+"count": 1,
+"slug": "surging_power",
+"titleZh": "澎湃力量",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "PARACHUTE ASSAULT",
+"count": 2,
+"slug": "parachute_assault",
+"titleZh": "伞降突袭",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "UPRISING",
+"count": 1,
+"slug": "uprising",
+"titleZh": "起义",
+"faction": "Poland",
+"kredits": 5
+},
+{
+"name": "P-38H LIGHTNING",
+"count": 2,
+"slug": "p38h_lightning",
+"titleZh": "P-38H 闪电",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "1st GRENADIER REGIMENT",
+"count": 1,
+"slug": "1st_grenadier_regiment",
+"titleZh": "第 1 掷弹兵团",
+"faction": "Poland",
+"kredits": 6
+},
+{
+"name": "NAVAL BATTLE",
+"count": 1,
+"slug": "naval_battle",
+"titleZh": "海战",
+"faction": "USA",
+"kredits": 7
+},
+{
+"name": "SEABORNE INVASION",
+"count": 1,
+"slug": "seaborne_invasion",
+"titleZh": "海上入侵",
+"faction": "USA",
+"kredits": 8
+},
+{
+"name": "B-29 SUPERFORTRESS",
+"count": 1,
+"slug": "b29_superfortress",
+"titleZh": "B-29 超级堡垒",
+"faction": "USA",
+"kredits": 12
+}
+]
+},
+{
+"id": "35708",
+"slug": "1",
+"url": "https://decks.kards.com/decks/35708-1",
+"title": "1 Cooler038#3095",
+"author": "",
+"nations": "UNITED STATES (27) JAPAN (12)",
+"rating": "2",
+"views": "326",
+"updated": "about 1 month ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "USACE",
+"count": 1,
+"slug": "usace",
+"titleZh": "陆军工程兵团",
+"faction": "USA",
+"kredits": 0
+},
+{
+"name": "15th CAVALRY REGIMENT",
+"count": 2,
+"slug": "15th_cavalry_regiment",
+"titleZh": "骑兵第十五联队",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "FOR FREEDOM",
+"count": 2,
+"slug": "for_freedom",
+"titleZh": "为了自由",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "M8 GREYHOUND",
+"count": 2,
+"slug": "m8_greyhound",
+"titleZh": "M8 灰狗",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "AIR, LAND & SEA",
+"count": 2,
+"slug": "air_land_sea",
+"titleZh": "海陆空",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "AIR CORPS FERRYING",
+"count": 2,
+"slug": "air_corps_ferrying",
+"titleZh": "航空兵团运输",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "DUCK",
+"count": 2,
+"slug": "duck",
+"titleZh": "J2F 鸭式",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "QUININE",
+"count": 2,
+"slug": "quinine",
+"titleZh": "奎宁",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "M20 SCOUT CAR",
+"count": 1,
+"slug": "m20_scout_car",
+"titleZh": "M20 侦察车",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "58th INFANTRY REGIMENT",
+"count": 1,
+"slug": "58th_infantry_regiment",
+"titleZh": "步兵第五十八联队",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "DEFEAT IN DETAIL",
+"count": 1,
+"slug": "defeat_in_detail",
+"titleZh": "逐个击破",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "511th AIRBORNE",
+"count": 1,
+"slug": "511th_airborne",
+"titleZh": "第 511 空降步兵团",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "4th ALABAMA",
+"count": 1,
+"slug": "4th_alabama",
+"titleZh": "第 4 阿拉巴马州步兵团",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "SPARS",
+"count": 1,
+"slug": "spars",
+"titleZh": "妇女预备队",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "1st DEFENSE BATTALION",
+"count": 1,
+"slug": "1st_defense_battalion",
+"titleZh": "第 1 防卫营",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "SHINYO MOTORBOATS",
+"count": 1,
+"slug": "shinyo_motorboats",
+"titleZh": "震洋特攻摩托艇",
+"faction": "Japan",
+"kredits": 1
+},
+{
+"name": "142nd INFANTRY REGIMENT",
+"count": 2,
+"slug": "142nd_infantry_regiment",
+"titleZh": "第 142 步兵团",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "MAGNIFICENT SEVENTH",
+"count": 2,
+"slug": "magnificent_seventh",
+"titleZh": "第 7 陆战团",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "AKITA REGIMENT",
+"count": 1,
+"slug": "akita_regiment",
+"titleZh": "秋田联队",
+"faction": "Japan",
+"kredits": 2
+},
+{
+"name": "GUNSHIP MISSION",
+"count": 1,
+"slug": "gunship_mission",
+"titleZh": "炮艇任务",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "A FEW GOOD MEN",
+"count": 1,
+"slug": "a_few_good_men",
+"titleZh": "好人寥寥",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "F4F-4 WILDCAT",
+"count": 1,
+"slug": "f4f4_wildcat",
+"titleZh": "F4F-4 野猫",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "C-47 SKYTRAIN",
+"count": 1,
+"slug": "c47_skytrain",
+"titleZh": "C-47 空中列车",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "COMMAND FAILURE",
+"count": 1,
+"slug": "command_failure",
+"titleZh": "指挥不当",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "KYOTO REGIMENT",
+"count": 1,
+"slug": "kyoto_regiment",
+"titleZh": "京都联队",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "YOKOSUKA E14Y",
+"count": 1,
+"slug": "yokosuka_e14y",
+"titleZh": "E14Y 零式小型水侦",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "KUMAMOTO REGIMENT",
+"count": 1,
+"slug": "kumamoto_regiment",
+"titleZh": "所罗门守备队",
+"faction": "Japan",
+"kredits": 3
+},
+{
+"name": "PARACHUTE ASSAULT",
+"count": 3,
+"slug": "parachute_assault",
+"titleZh": "伞降突袭",
+"faction": "USA",
+"kredits": 4
+}
+]
+},
+{
+"id": "35638",
+"slug": "uspor-heavy",
+"url": "https://decks.kards.com/decks/35638-uspor-heavy",
+"title": "US/POR HEAVY トム・ブラウン#5319",
+"author": "",
+"nations": "UNITED STATES (27) POLAND (12)",
+"rating": "2",
+"views": "257",
+"updated": "about 1 month ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "DURESS",
+"count": 3,
+"slug": "duress",
+"titleZh": "胁迫",
+"faction": "USA",
+"kredits": 0
+},
+{
+"name": "LAND OF THE FREE",
+"count": 4,
+"slug": "land_of_the_free",
+"titleZh": "自由之地",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "ANDERS' ARMY",
+"count": 2,
+"slug": "anders_army",
+"titleZh": "安德斯军团",
+"faction": "Poland",
+"kredits": 1
+},
+{
+"name": "LES TERRIBLES",
+"count": 3,
+"slug": "les_terribles",
+"titleZh": "骇人步兵团",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "28th INFANTRY REGIMENT",
+"count": 3,
+"slug": "28th_infantry_regiment",
+"titleZh": "第 28 步兵团",
+"faction": "Poland",
+"kredits": 2
+},
+{
+"name": "4th MARINES",
+"count": 3,
+"slug": "4th_marines",
+"titleZh": "第 4 陆战团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "1st INFANTRY REGIMENT",
+"count": 3,
+"slug": "1st_infantry_regiment",
+"titleZh": "永先者团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "DANUTA",
+"count": 2,
+"slug": "danuta",
+"titleZh": "达努塔装甲列车",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "6th INFANTRY BRIGADE",
+"count": 2,
+"slug": "6th_infantry_brigade",
+"titleZh": "第 6 步兵旅",
+"faction": "Poland",
+"kredits": 3
+},
+{
+"name": "CADET NURSE CORPS",
+"count": 1,
+"slug": "cadet_nurse_corps",
+"titleZh": "军校护士团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "BOLSTER THE RANKS",
+"count": 3,
+"slug": "bolster_the_ranks",
+"titleZh": "激励部队",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "5th RANGERS",
+"count": 3,
+"slug": "5th_rangers",
+"titleZh": "第 5 游骑兵营",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "3rd CARPATHIAN",
+"count": 2,
+"slug": "3rd_carpathian",
+"titleZh": "喀尔巴阡第 3 步兵营",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "STARS & STRIPES",
+"count": 2,
+"slug": "stars_stripes",
+"titleZh": "星条旗",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "116th INFANTRY REGIMENT",
+"count": 2,
+"slug": "116th_infantry_regiment",
+"titleZh": "第 116 步兵团",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "15th WOLVES REGIMENT",
+"count": 1,
+"slug": "15th_wolves_regiment",
+"titleZh": "第 15 狼步兵团",
+"faction": "Poland",
+"kredits": 5
+}
+]
+},
+{
+"id": "35469",
+"slug": "usa-allstars",
+"url": "https://decks.kards.com/decks/35469-usa-allstars",
+"title": "USA ALLSTARS Grape Scissors#5481",
+"author": "",
+"nations": "UNITED STATES (27) ANZAC (12)",
+"rating": "0",
+"views": "972",
+"updated": "about 1 month ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "ENEMY SPOTTED",
+"count": 1,
+"slug": "enemy_spotted",
+"titleZh": "发现敌人",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "DINGO",
+"count": 4,
+"slug": "dingo",
+"titleZh": "丁格犬侦察车",
+"faction": "Anzac",
+"kredits": 1
+},
+{
+"name": "593rd JASCO",
+"count": 1,
+"slug": "593rd_jasco",
+"titleZh": "第 593 联合通信连",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "THE WAR MACHINE",
+"count": 4,
+"slug": "the_war_machine",
+"titleZh": "战争机器",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "TASK FORCE 44",
+"count": 4,
+"slug": "task_force_44",
+"titleZh": "第 44 特混舰队",
+"faction": "Anzac",
+"kredits": 2
+},
+{
+"name": "COUNTER STRIKE",
+"count": 1,
+"slug": "counter_strike",
+"titleZh": "反袭",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "AIR DEFENSE",
+"count": 1,
+"slug": "air_defense",
+"titleZh": "防空",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "A FEW GOOD MEN",
+"count": 1,
+"slug": "a_few_good_men",
+"titleZh": "好人寥寥",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "NZANS",
+"count": 3,
+"slug": "nzans",
+"titleZh": "新西兰陆军护理队",
+"faction": "Anzac",
+"kredits": 3
+},
+{
+"name": "USS MISSOURI",
+"count": 1,
+"slug": "uss_missouri",
+"titleZh": "USS 密苏里号",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "US MILITARY RESEARCH",
+"count": 1,
+"slug": "us_military_research",
+"titleZh": "美国军事研发",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "THUNDERBOLT",
+"count": 1,
+"slug": "thunderbolt",
+"titleZh": "霹雳师",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "FIFTH OHIO",
+"count": 1,
+"slug": "fifth_ohio",
+"titleZh": "俄亥俄州第 5 步兵团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "106th QUARTERMASTERS",
+"count": 2,
+"slug": "106th_quartermasters",
+"titleZh": "第 106 军需连",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "THE AMERICAN GUARD",
+"count": 1,
+"slug": "the_american_guard",
+"titleZh": "美国人卫队",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "101st AIRBORNE",
+"count": 1,
+"slug": "101st_airborne",
+"titleZh": "第 101 空降师",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "WAR BONDS",
+"count": 3,
+"slug": "war_bonds",
+"titleZh": "战争债券",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "TROPIC LIGHTNING",
+"count": 1,
+"slug": "tropic_lightning_vet",
+"titleZh": "热带闪电师",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "TIGERCAT",
+"count": 1,
+"slug": "tigercat",
+"titleZh": "F7F 虎猫",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "STRATEGIC BOMBING",
+"count": 1,
+"slug": "strategic_bombing",
+"titleZh": "战略轰炸",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "NAVAL BATTLE",
+"count": 1,
+"slug": "naval_battle",
+"titleZh": "海战",
+"faction": "USA",
+"kredits": 7
+},
+{
+"name": "THE ANZAC SPIRIT",
+"count": 1,
+"slug": "the_anzac_spirit",
+"titleZh": "澳新军团精神",
+"faction": "Anzac",
+"kredits": 8
+},
+{
+"name": "SEABORNE INVASION",
+"count": 1,
+"slug": "seaborne_invasion",
+"titleZh": "海上入侵",
+"faction": "USA",
+"kredits": 8
+},
+{
+"name": "M26 PERSHING",
+"count": 1,
+"slug": "m26_pershing",
+"titleZh": "M26 潘兴",
+"faction": "USA",
+"kredits": 10
+},
+{
+"name": "B-29 SUPERFORTRESS",
+"count": 1,
+"slug": "b29_superfortress",
+"titleZh": "B-29 超级堡垒",
+"faction": "USA",
+"kredits": 12
+}
+]
+},
+{
+"id": "33158",
+"slug": "a-high-price-isnt-always-a-bad-deal",
+"url": "https://decks.kards.com/decks/33158-a-high-price-isnt-always-a-bad-deal",
+"title": "A HIGH PRICE ISN'T ALWAYS A BAD DEAL Heiting#4128",
+"author": "",
+"nations": "GERMANY (35) UNITED STATES (4)",
+"rating": "2",
+"views": "2790",
+"updated": "2 months ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "30. INFANTRY REGIMENT",
+"count": 4,
+"slug": "30_infantry_regiment",
+"titleZh": "第 30 步兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "102. GRENADIER",
+"count": 2,
+"slug": "102_grenadier_vet",
+"titleZh": "第 102 掷弹兵团",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "PANZER I-A",
+"count": 2,
+"slug": "panzer_ia",
+"titleZh": "一号坦克 A 型",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "FOR FREEDOM",
+"count": 2,
+"slug": "for_freedom",
+"titleZh": "为了自由",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "158. NACHSCHUB",
+"count": 1,
+"slug": "158_nachschub",
+"titleZh": "第 158 补给营",
+"faction": "Germany",
+"kredits": 1
+},
+{
+"name": "PANZER 35(t)",
+"count": 3,
+"slug": "panzer_35t",
+"titleZh": "35(t) 坦克",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "KETTENKRAD",
+"count": 1,
+"slug": "kettenkrad",
+"titleZh": "轻型履带摩托车",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "PONTOON BRIDGE",
+"count": 1,
+"slug": "pontoon_bridge",
+"titleZh": "浮桥",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "HEINKEL HE 115",
+"count": 1,
+"slug": "heinkel_he_115",
+"titleZh": "He 115",
+"faction": "Germany",
+"kredits": 2
+},
+{
+"name": "3. PANZERGRENADIER",
+"count": 3,
+"slug": "3_panzergrenadier",
+"titleZh": "第 3 装甲掷弹兵团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "BLUE LEGION",
+"count": 2,
+"slug": "blue_legion",
+"titleZh": "蓝色军团",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "JAGDPANZER IV",
+"count": 2,
+"slug": "jagdpanzer_iv",
+"titleZh": "四号坦克歼击车",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "REICH RESEARCH",
+"count": 1,
+"slug": "reich_research",
+"titleZh": "德意志帝国研发",
+"faction": "Germany",
+"kredits": 3
+},
+{
+"name": "1st INFANTRY REGIMENT",
+"count": 1,
+"slug": "1st_infantry_regiment",
+"titleZh": "永先者团",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "DETAILED RECON",
+"count": 2,
+"slug": "detailed_recon",
+"titleZh": "周密侦察",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "ENIGMA",
+"count": 2,
+"slug": "enigma",
+"titleZh": "恩尼格玛",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "43. INFANTRY REGIMENT",
+"count": 1,
+"slug": "43_infantry_regiment",
+"titleZh": "第 43 步兵团",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "FRONT AND HOMELAND",
+"count": 1,
+"slug": "front_and_homeland",
+"titleZh": "前线与家乡",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "SALAMANDER",
+"count": 1,
+"slug": "salamander",
+"titleZh": "He 162 蝾螈",
+"faction": "Germany",
+"kredits": 4
+},
+{
+"name": "HENSCHEL HS 129",
+"count": 2,
+"slug": "henschel_hs_129",
+"titleZh": "Hs 129",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "WINDHUND DIVISION",
+"count": 1,
+"slug": "windhund_division",
+"titleZh": "灰猎犬师",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "KM TIRPITZ",
+"count": 1,
+"slug": "km_tirpitz",
+"titleZh": "KM 提尔皮茨号",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "CROSSFIRE",
+"count": 1,
+"slug": "crossfire",
+"titleZh": "交叉火力",
+"faction": "Germany",
+"kredits": 5
+},
+{
+"name": "HEINKEL HE 219",
+"count": 1,
+"slug": "heinkel_he_219",
+"titleZh": "He 219 夜枭",
+"faction": "Germany",
+"kredits": 5
+}
+]
+},
+{
+"id": "35206",
+"slug": "kredits",
+"url": "https://decks.kards.com/decks/35206-kredits",
+"title": "KREDITS Adolfo el hit#2835",
+"author": "",
+"nations": "UNITED STATES (30) ANZAC (9)",
+"rating": "3",
+"views": "897",
+"updated": "about 2 months ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "DINGO",
+"count": 4,
+"slug": "dingo",
+"titleZh": "丁格犬侦察车",
+"faction": "Anzac",
+"kredits": 1
+},
+{
+"name": "AIR CORPS FERRYING",
+"count": 2,
+"slug": "air_corps_ferrying",
+"titleZh": "航空兵团运输",
+"faction": "USA",
+"kredits": 1
+},
+{
+"name": "A FEW GOOD MEN",
+"count": 1,
+"slug": "a_few_good_men",
+"titleZh": "好人寥寥",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "OVERCAST",
+"count": 3,
+"slug": "overcast",
+"titleZh": "阴云密布",
+"faction": "USA",
+"kredits": 2
+},
+{
+"name": "THUNDERBOLT",
+"count": 1,
+"slug": "thunderbolt",
+"titleZh": "霹雳师",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "US MILITARY RESEARCH",
+"count": 1,
+"slug": "us_military_research",
+"titleZh": "美国军事研发",
+"faction": "USA",
+"kredits": 3
+},
+{
+"name": "NZANS",
+"count": 3,
+"slug": "nzans",
+"titleZh": "新西兰陆军护理队",
+"faction": "Anzac",
+"kredits": 3
+},
+{
+"name": "5th RANGERS",
+"count": 3,
+"slug": "5th_rangers",
+"titleZh": "第 5 游骑兵营",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "106th QUARTERMASTERS",
+"count": 2,
+"slug": "106th_quartermasters",
+"titleZh": "第 106 军需连",
+"faction": "USA",
+"kredits": 4
+},
+{
+"name": "121st INFANTRY REGIMENT",
+"count": 3,
+"slug": "121st_infantry_regiment",
+"titleZh": "第 121 步兵团",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "STARS & STRIPES",
+"count": 1,
+"slug": "stars_stripes",
+"titleZh": "星条旗",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "WAR BONDS",
+"count": 2,
+"slug": "war_bonds",
+"titleZh": "战争债券",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "TROPIC LIGHTNING",
+"count": 1,
+"slug": "tropic_lightning_vet",
+"titleZh": "热带闪电师",
+"faction": "USA",
+"kredits": 5
+},
+{
+"name": "TIGERCAT",
+"count": 1,
+"slug": "tigercat",
+"titleZh": "F7F 虎猫",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "P-51 MUSTANG",
+"count": 3,
+"slug": "p51_mustang",
+"titleZh": "P-51 野马",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "A-24 BANSHEE",
+"count": 2,
+"slug": "a24_banshee",
+"titleZh": "A-24 女妖",
+"faction": "USA",
+"kredits": 6
+},
+{
+"name": "SEABORNE INVASION",
+"count": 1,
+"slug": "seaborne_invasion",
+"titleZh": "海上入侵",
+"faction": "USA",
+"kredits": 8
+},
+{
+"name": "B-17 FLYING FORTRESS",
+"count": 2,
+"slug": "b17_flying_fortress",
+"titleZh": "B-17 飞行堡垒",
+"faction": "USA",
+"kredits": 8
+},
+{
+"name": "THE ANZAC SPIRIT",
+"count": 2,
+"slug": "the_anzac_spirit",
+"titleZh": "澳新军团精神",
+"faction": "Anzac",
+"kredits": 8
+},
+{
+"name": "M26 PERSHING",
+"count": 1,
+"slug": "m26_pershing",
+"titleZh": "M26 潘兴",
+"faction": "USA",
+"kredits": 10
+}
+]
+},
+{
+"id": "35933",
+"slug": "lazy-red-soup",
+"url": "https://decks.kards.com/decks/35933-lazy-red-soup",
+"title": "LAZY RED SOUP Dragonfly_Tower#6257",
+"author": "",
+"nations": "SOVIET UNION (27) FINLAND (12)",
+"rating": "0",
+"views": "730",
+"updated": "15 days ago",
+"ver": "v53",
+"cardTotal": 39,
+"cards": [
+{
+"name": "FORGED IN FIRE",
+"count": 4,
+"slug": "forged_in_fire",
+"titleZh": "千锤百炼",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "132nd OMSK",
+"count": 3,
+"slug": "132nd_omsk",
+"titleZh": "鄂木斯克第 132 团",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "60th CAVALRY REGIMENT",
+"count": 2,
+"slug": "60th_cavalry_regiment",
+"titleZh": "骑兵第 60 团",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "289th GATCHINA",
+"count": 1,
+"slug": "289th_gatchina",
+"titleZh": "加特契纳第 289 团",
+"faction": "Soviet",
+"kredits": 2
+},
+{
+"name": "DECOY TACTICS",
+"count": 4,
+"slug": "decoy_tactics",
+"titleZh": "诱饵战术",
+"faction": "Finland",
+"kredits": 3
+},
+{
+"name": "INFANTRY REGIMENT 25",
+"count": 3,
+"slug": "infantry_regiment_25",
+"titleZh": "第 25 步兵团",
+"faction": "Finland",
+"kredits": 3
+},
+{
+"name": "44th SILESIA",
+"count": 2,
+"slug": "44th_silesia",
+"titleZh": "西里西亚第 44 团",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "61st KIRKENES",
+"count": 2,
+"slug": "61st_kirkenes",
+"titleZh": "希尔克内斯第 61 团",
+"faction": "Soviet",
+"kredits": 3
+},
+{
+"name": "77th GUARDS",
+"count": 4,
+"slug": "77th_guards",
+"titleZh": "近卫步兵第 77 团",
+"faction": "Soviet",
+"kredits": 4
+},
+{
+"name": "WHITE GUARD",
+"count": 3,
+"slug": "white_guard",
+"titleZh": "白卫队",
+"faction": "Finland",
+"kredits": 4
+},
+{
+"name": "COASTAL BATTALION 7",
+"count": 2,
+"slug": "coastal_battalion_7",
+"titleZh": "第 7 海岸步兵营",
+"faction": "Finland",
+"kredits": 4
+},
+{
+"name": "T-34 76 PL",
+"count": 2,
+"slug": "t34_76_pl",
+"titleZh": "T-34-76 PL",
+"faction": "Poland",
+"kredits": 4
+},
+{
+"name": "KV-1S",
+"count": 3,
+"slug": "kv1s",
+"titleZh": "KV-1S",
+"faction": "Soviet",
+"kredits": 5
+},
+{
+"name": "71st ZHYTOMYR",
+"count": 2,
+"slug": "71st_zhytomyr",
+"titleZh": "日托米尔第 71 团",
+"faction": "Soviet",
+"kredits": 5
+},
+{
+"name": "MONASTYR",
+"count": 1,
+"slug": "monastyr",
+"titleZh": "修道院行动",
+"faction": "Soviet",
+"kredits": 8
+},
+{
+"name": "IS II 1944 EARLY",
+"count": 1,
+"slug": "is_ii_1944_early",
+"titleZh": "IS-2 1944 早期型",
+"faction": "Soviet",
+"kredits": 10
+}
+]
+}
+]
