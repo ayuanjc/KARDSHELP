@@ -112,6 +112,9 @@ node scripts/selftest.js
 # cards=1646 owned=562 decks=21
 # deck=RATE MY DECK | BRITAIN (32) ANZAC (7)
 # need=39 have=17 missing=22 completeness=44%
+
+node scripts/ci-smoke.js      # GitHub Actions 跑的冒烟测试：不依赖游戏与 Electron
+npm run preview               # 生成单文件 docs/index.html（内联 CSS/JS，可直接部署）
 ```
 
 ### 已知限制
