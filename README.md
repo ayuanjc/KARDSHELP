@@ -1,5 +1,7 @@
 # KARDSHELP
 
+[![ci](https://github.com/ayuanjc/KARDSHELP/actions/workflows/ci.yml/badge.svg)](https://github.com/ayuanjc/KARDSHELP/actions/workflows/ci.yml) [![demo](https://img.shields.io/badge/demo-live%20%E5%9C%A8%E7%BA%BF-brightgreen?logo=githubpages&logoColor=white)](https://ayuanjc.github.io/KARDSHELP/) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![electron](https://img.shields.io/badge/electron-33-47848f?logo=electron&logoColor=white)](package.json)
+
 **Deck gap checker & ladder meta companion for KARDS — offline, local-first.**
 KARDS 卡组缺卡检查 + 天梯环境助手，完全本地运行。
 

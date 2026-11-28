@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Smoke test core logic
+        run: |
+          node -e "const KH=require('./src/core.js');const c=require('./app/data/cards.json');const o=require('./app/data/owned.json');const d=require('./app/data/decks.json');const i=KH.buildIndex(c,o);const m=KH.computeMeta(d,i);if(!m.decks||!m.decks.length)throw new Error('meta empty');const deck=d[0];const text=deck.cards.map(x=>x.count+'x ('+x.cost+'K) '+x.titleZh).join('\\n');const t=KH.analyze(text,i);if(!t.need)throw new Error('analyze failed');console.log('cards',c.length,'owned',o.length,'decks',d.length,'need',t.need,'missing',t.missingCount);"
+      - name: Build single-file HTML
+        run: node scripts/make_preview.js docs/index.html
+      - name: Verify build artifact
+        run: |
+          node -e "const fs=require('fs');const h=fs.readFileSync('docs/index.html','utf8');if(!h.includes('window.__KH_DATA__'))throw new Error('no inlined data');if(!h.includes('<style>'))throw new Error('no inlined css');if(/<script[^>]*src=/.test(h))throw new Error('external refs remain');console.log('bytes',h.length);"
