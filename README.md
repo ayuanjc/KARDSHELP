@@ -5,6 +5,8 @@ KARDS 卡组缺卡检查 + 天梯环境助手，完全本地运行。
 
 粘贴游戏里 Copy Deck 的文本，立刻看到缺哪几张卡、够不够组、还差多少；附带收藏浏览、参考卡组库环境统计，以及给本地 agent 调用的 HTTP API。
 
+**在线体验 / Live demo**（浏览器直接打开，无需安装）：https://ayuanjc.github.io/KARDSHELP/ — 网页版内联了卡池与参考卡组，不读游戏内存；一键读取真实收藏请用桌面版（`npm install && npm start`）。
+
 ---
 
 ## 中文
