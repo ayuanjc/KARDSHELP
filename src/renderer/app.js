@@ -1,6 +1,7 @@
 'use strict';
 /* KARDSHELP renderer — 无依赖，依赖 ../core.js 暴露的 KHCore */
-var S = { cards: [], owned: [], decks: [], meta: null, apiPort: 0, ownedSource: 'bundled' };
+var S = { cards: [], owned: [], decks: [], meta: null, apiPort: 0, ownedSource: 'bundled',
+  idx: null, readiness: null, plan: null, lastAnalysis: null };
 var KH = window.KHCore;
 /* 预览模式：无 Electron preload 时用内联数据自建 kh 桩，方便在浏览器里验证 UI */
 if (!window.kh && window.__KH_DATA__) {
@@ -29,6 +30,7 @@ function nav(view) {
   $$('.nav-item').forEach(function (b) { b.classList.toggle('active', b.dataset.view === view); });
   $$('.view').forEach(function (v) { v.classList.toggle('active', v.id === 'view-' + view); });
   if (view === 'meta') renderMeta();
+  if (view === 'plan') renderPlan();
   if (view === 'collection') renderCollection();
   if (view === 'decks') renderDecks();
   if (view === 'api') renderApi();
@@ -62,6 +64,18 @@ function renderResult(res) {
       missingRows.map(gapRow).join('') + '</div>';
     if (byFac) html += '<div class="tiny" style="margin-top:10px">缺卡阵营：' + esc(byFac) + '</div>';
     if (byRar) html += '<div class="tiny">缺卡稀有度：' + esc(byRar) + '</div>';
+    var plan = KH.gapPlan(res, S.meta, { limit: 6 });
+    if (plan.items.length) {
+      html += '<div class="sec-title">最该先合成 · 出场率高且这套缺<span class="tiny"> 出场率取自卡组库 ' + plan.deckCount + ' 套</span></div>' +
+        '<div class="gap-list">' + plan.items.map(function (x) {
+          var hot = x.inMeta;
+          return '<div class="gap-row"><span class="k">' + (x.kredits == null ? '-' : x.kredits) + '</span>' +
+            '<span class="nm">' + esc(x.titleZh || x.titleEn) + '<span class="meta"> 缺 ' + x.missing + '</span></span>' +
+            '<span class="need">' + (hot ? '出场 ' + x.share + '%' : '卡组库未收录') + '</span>' +
+            '<span class="tag ' + (hot ? 'partial' : 'unknown') + '">' + (hot ? '热门' : '冷门') + '</span></div>';
+        }).join('') + '</div>';
+    }
+    html += '<div class="toolbar" style="margin-top:10px"><button id="btnCopyGap" class="ghost">复制缺卡清单</button></div>';
   } else {
     html += '<div class="sec-title" style="color:var(--green)">全部齐备</div>';
   }
@@ -77,6 +91,29 @@ function renderResult(res) {
       okRows.map(gapRow).join('') + '</div>';
   }
   body.innerHTML = html;
+  S.lastAnalysis = res;
+  var cp = $('#btnCopyGap');
+  if (cp) cp.addEventListener('click', function () { copyGapText(res); });
+}
+
+/* 缺卡清单复制成游戏 Copy Deck 同款格式，可直接粘回客户端核对 */
+function fallbackCopy(text) {
+  var ta = document.createElement('textarea');
+  ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+  document.body.appendChild(ta); ta.select();
+  try { document.execCommand('copy'); } catch (e) {}
+  document.body.removeChild(ta);
+}
+function copyGapText(res) {
+  var lines = (res.rows || []).filter(function (r) { return r.missing > 0; }).map(function (r) {
+    return r.missing + 'x (' + (r.cost == null ? 9 : r.cost) + 'K) ' + (r.titleZh || r.titleEn || r.name);
+  });
+  if (!lines.length) { setText('#parseHint', '没有缺卡可复制'); return; }
+  var text = lines.join('\n');
+  var done = function () { setText('#parseHint', '已复制 ' + lines.length + ' 行缺卡清单'); };
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+  } else { fallbackCopy(text); done(); }
 }
 
 function gapRow(r) {
@@ -135,11 +172,13 @@ function renderCollection() {
     if (o.faction) facs[o.faction] = (facs[o.faction] || 0) + 1;
   });
   var topFac = Object.keys(facs).sort(function (a, b) { return facs[b] - facs[a]; })[0];
+  var st = S.idx ? KH.ownedStats(S.idx) : null;
   $('#colStats').innerHTML =
     '<div class="stat"><div class="v">' + S.owned.length + '</div><div class="l">卡种</div></div>' +
     '<div class="stat"><div class="v">' + total + '</div><div class="l">总张数</div></div>' +
     '<div class="stat"><div class="v">' + gold + '</div><div class="l">金卡</div></div>' +
-    '<div class="stat"><div class="v">' + (topFac ? esc(topFac) + ' ' + facs[topFac] : '—') + '</div><div class="l">最大阵营</div></div>';
+    '<div class="stat"><div class="v">' + (topFac ? esc(topFac) + ' ' + facs[topFac] : '—') + '</div><div class="l">最大阵营</div></div>' +
+    (st ? '<div class="stat"><div class="v">' + st.matchRate + '%</div><div class="l">对齐官方卡表</div></div>' : '');
   var q = $('#colSearch').value.trim().toLowerCase();
   var list = S.owned.slice().sort(function (a, b) {
     return (b.total || 0) - (a.total || 0) || String(a.titleZh || '').localeCompare(String(b.titleZh || ''), 'zh');
@@ -174,19 +213,78 @@ function renderDecks() {
       sel.appendChild(o);
     });
   }
+  if (!S.readiness) S.readiness = KH.deckReadiness(S.decks, S.idx);
   var f = sel.value;
-  var list = S.decks.filter(function (d) { return !f || KH.factionOfDeck(d.nations).main === f; });
-  $('#deckCount').textContent = list.length + ' 个卡组 · 数据源 decks.kards.com';
-  $('#deckList').innerHTML = list.map(function (d) {
+  var sortEl = $('#deckSort');
+  var sort = sortEl ? sortEl.value : 'rate';
+  var readyOnly = $('#deckReadyOnly') && $('#deckReadyOnly').checked;
+  var list = S.decks.map(function (d, i) { return { d: d, r: S.readiness[i] }; }).filter(function (e) {
+    if (f && KH.factionOfDeck(e.d.nations).main !== f) return false;
+    if (readyOnly && e.r.completeness < 100) return false;
+    return true;
+  });
+  if (sort === 'rate') list.sort(function (a, b) { return b.r.completeness - a.r.completeness; });
+  var avg = S.readiness.length
+    ? Math.round(S.readiness.reduce(function (s, x) { return s + x.completeness; }, 0) / S.readiness.length) : 0;
+  $('#deckCount').textContent = list.length + ' 个卡组 · 平均可行度 ' + avg + '% · 数据源 decks.kards.com';
+  $('#deckList').innerHTML = list.map(function (e) {
+    var d = e.d, r = e.r;
     var fac = KH.factionOfDeck(d.nations);
+    var cls = r.completeness >= 100 ? 'ok' : r.completeness >= 60 ? 'partial' : 'missing';
+    var label = r.completeness >= 100 ? '已能组' : '可组 ' + r.completeness + '%';
     return '<div class="deck-card" data-url="' + esc(d.url || '') + '">' +
       '<div class="t">' + esc(d.title || d.slug) + '</div>' +
       '<div class="m">' + esc(d.author || '') + ' · ' + esc(d.nations || '') + ' · ' + (d.cardTotal || 0) + ' 张</div>' +
       '<div class="tags"><span class="tag ok">' + esc(fac.mainZh || '—') + '</span>' +
+      '<span class="tag ' + cls + '">' + label + '</span>' +
+      (r.missing ? '<span class="tag unknown">缺 ' + r.missing + '</span>' : '') +
       (d.rating ? '<span class="tag unknown">评分 ' + esc(d.rating) + '</span>' : '') +
       (d.views ? '<span class="tag unknown">' + esc(d.views) + ' 查看</span>' : '') +
       (d.ver ? '<span class="tag unknown">' + esc(d.ver) + '</span>' : '') + '</div></div>';
   }).join('') || '<div class="tiny">暂无卡组</div>';
+}
+
+/* ---- 合成计划（跨卡组缺口汇总） ---- */
+function renderPlan() {
+  if (!S.idx) return;
+  if (!S.plan) S.plan = KH.craftImpact(S.decks, S.idx, { limit: 500 });
+  if (!S.readiness) S.readiness = KH.deckReadiness(S.decks, S.idx);
+  var p = S.plan, rd = S.readiness;
+  var avg = rd.length ? Math.round(rd.reduce(function (s, x) { return s + x.completeness; }, 0) / rd.length) : 0;
+  var readyN = rd.filter(function (x) { return x.completeness >= 100; }).length;
+  var totalDef = p.items.reduce(function (s, e) { return s + e.deficit; }, 0);
+  $('#planStats').innerHTML =
+    '<div class="stat"><div class="v">' + p.totalCards + '</div><div class="l">全库缺口卡种</div></div>' +
+    '<div class="stat"><div class="v">' + totalDef + '</div><div class="l">合计缺张</div></div>' +
+    '<div class="stat"><div class="v">' + avg + '%</div><div class="l">平均可行度</div></div>' +
+    '<div class="stat"><div class="v">' + readyN + ' / ' + rd.length + '</div><div class="l">现在就能组</div></div>';
+  var sel = $('#planFaction');
+  if (sel && sel.options.length <= 1) {
+    var facs = {};
+    p.items.forEach(function (e) { if (e.faction) facs[e.faction] = (facs[e.faction] || 0) + 1; });
+    Object.keys(facs).sort(function (a, b) { return facs[b] - facs[a]; }).forEach(function (k) {
+      var o = document.createElement('option');
+      o.value = k; o.textContent = facZh(k) + ' (' + facs[k] + ')';
+      sel.appendChild(o);
+    });
+  }
+  var f = sel ? sel.value : '';
+  var onlyUnlock = $('#planOnlyUnlock') && $('#planOnlyUnlock').checked;
+  var list = p.items.filter(function (e) {
+    return (!f || e.faction === f) && (!onlyUnlock || e.unlocks > 0);
+  });
+  $('#planHint').textContent = list.length + ' 张上榜 · 合成分 = 覆盖卡组数 × 缺口权重';
+  var head = '<thead><tr><th>卡名</th><th>阵营</th><th>稀有度</th><th class="num">费</th>' +
+    '<th class="num">在几套</th><th class="num">总缺</th><th class="num">优先分</th><th>解锁</th></tr></thead>';
+  var rows = list.slice(0, 400).map(function (e) {
+    return '<tr><td>' + esc(e.titleZh || e.titleEn) + '</td><td>' + esc(facZh(e.faction)) + '</td>' +
+      '<td>' + esc(KH.RARITIES[e.rarity] || e.rarity || '') + '</td>' +
+      '<td class="num">' + (e.kredits == null ? '' : e.kredits) + '</td>' +
+      '<td class="num">' + e.decks + '</td><td class="num">' + e.deficit + '</td>' +
+      '<td class="num">' + e.score + '</td>' +
+      '<td>' + (e.unlocks ? '<span class="tag ok">齐 ' + e.unlocks + ' 套</span>' : '<span class="tiny">—</span>') + '</td></tr>';
+  }).join('');
+  $('#planTable').innerHTML = head + '<tbody>' + rows + '</tbody>';
 }
 
 /* ---- 本地接口 ---- */
@@ -199,6 +297,8 @@ function renderApi() {
     'GET   ' + base + '/api/cards?q=monty             卡池检索（1646 张）',
     'GET   ' + base + '/api/decks?faction=Japan       卡组库（按阵营过滤）',
     'GET   ' + base + '/api/meta                      阵营分布 / 高频卡 / 费用曲线',
+    'GET   ' + base + '/api/readiness               卡组库每套的可行度（按你的收藏算）',
+    'GET   ' + base + '/api/plan?limit=50            合成计划：补哪张卡能救活最多套卡组',
     'POST  ' + base + '/api/parse                     {"text":"4x (1K) 帝国敕令"} → 缺卡分析',
     '',
     '# 示例',
@@ -327,6 +427,8 @@ function boot() {
   loading.then(function (data) {
     S.cards = data.cards || []; S.owned = data.owned || []; S.decks = data.decks || [];
     S.meta = data.meta || null; S.apiPort = data.apiPort; S.ownedSource = data.ownedSource || 'bundled';
+    S.idx = KH.buildIndex(S.cards, S.owned);
+    S.readiness = null; S.plan = null;
     $('#ownedBadge').textContent = '收藏 ' + S.owned.length + ' 种' + (S.ownedSource === 'user' ? ' (已导入)' : '');
     $('#apiBadge').textContent = 'API :' + S.apiPort;
     $$('.nav-item').forEach(function (b) { b.addEventListener('click', function () { nav(b.dataset.view); }); });
@@ -367,6 +469,10 @@ function boot() {
     applyTheme();
     $('#colSearch').addEventListener('input', renderCollection);
     $('#deckFilter').addEventListener('change', renderDecks);
+    if ($('#deckSort')) $('#deckSort').addEventListener('change', renderDecks);
+    if ($('#deckReadyOnly')) $('#deckReadyOnly').addEventListener('change', renderDecks);
+    if ($('#planFaction')) $('#planFaction').addEventListener('change', renderPlan);
+    if ($('#planOnlyUnlock')) $('#planOnlyUnlock').addEventListener('change', renderPlan);
     $('#btnImport').addEventListener('click', function () { $('#fileInput').click(); });
     $('#fileInput').addEventListener('change', function (e) { if (e.target.files[0]) importFile(e.target.files[0]); });
     $('#deckList').addEventListener('click', function (e) {

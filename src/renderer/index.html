@@ -13,9 +13,10 @@
     <nav>
       <button class="nav-item active" data-view="check"><span class="ico">1</span>卡组检查</button>
       <button class="nav-item" data-view="meta"><span class="ico">2</span>天梯环境</button>
-      <button class="nav-item" data-view="collection"><span class="ico">3</span>我的收藏</button>
-      <button class="nav-item" data-view="decks"><span class="ico">4</span>卡组库</button>
-      <button class="nav-item" data-view="api"><span class="ico">5</span>本地接口</button>
+      <button class="nav-item" data-view="plan"><span class="ico">3</span>合成计划</button>
+      <button class="nav-item" data-view="collection"><span class="ico">4</span>我的收藏</button>
+      <button class="nav-item" data-view="decks"><span class="ico">5</span>卡组库</button>
+      <button class="nav-item" data-view="api"><span class="ico">6</span>本地接口</button>
     </nav>
     <div class="side-foot"><span id="ownedBadge">收藏 —</span><span id="apiBadge">API :—</span>
       <button id="btnTheme" class="theme-btn">主题：跟随系统</button>
@@ -48,6 +49,16 @@
       </div>
       <div class="panel"><div class="panel-title">出场率最高的卡<span class="tiny"> ✓ = 你已拥有</span></div><div id="hotCards" class="hot-list"></div></div>
     </section>
+    <section class="view" id="view-plan">
+      <header class="page-head"><h1>合成计划</h1><p>把卡组库里 21 套卡组的缺口汇总：补哪张卡，能同时救活最多套。</p></header>
+      <div class="stats" id="planStats"></div>
+      <div class="toolbar">
+        <select id="planFaction"><option value="">全部阵营</option></select>
+        <label class="tiny" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="planOnlyUnlock">只看能凑齐整套的</label>
+        <span class="tiny" id="planHint"></span>
+      </div>
+      <div class="panel table-wrap"><table class="tbl" id="planTable"></table></div>
+    </section>
     <section class="view" id="view-collection">
       <header class="page-head"><h1>我的收藏</h1><p>直接读取游戏内存里的真实库存：不用手抄，也不用导出 CSV。</p></header>
       <div class="panel read-panel">
@@ -71,7 +82,12 @@
     </section>
     <section class="view" id="view-decks">
       <header class="page-head"><h1>卡组库</h1><p>社区高评分卡组，点开在浏览器查看原页。</p></header>
-      <div class="toolbar"><select id="deckFilter"><option value="">全部阵营</option></select><span class="tiny" id="deckCount"></span></div>
+      <div class="toolbar">
+        <select id="deckFilter"><option value="">全部阵营</option></select>
+        <select id="deckSort"><option value="rate">按可行度排序</option><option value="origin">按原始顺序</option></select>
+        <label class="tiny" style="display:flex;align-items:center;gap:6px"><input type="checkbox" id="deckReadyOnly">只看我已经能组的</label>
+        <span class="tiny" id="deckCount"></span>
+      </div>
       <div id="deckList" class="deck-grid"></div>
     </section>
     <section class="view" id="view-api">

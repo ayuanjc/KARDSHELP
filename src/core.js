@@ -33,22 +33,29 @@
 
   // index: cards (pool) + owned (player collection)
   function buildIndex(cards, owned) {
-    const byName = new Map(), byTight = new Map(), byImport = new Map();
+    const byName = new Map(), byTight = new Map(), byImport = new Map(), bySlug = new Map();
     for (const c of cards) {
       for (const t of [c.titleZh, c.titleEn]) {
         if (!t) continue;
         byName.set(norm(t), c); byTight.set(tight(t), c);
       }
       if (c.importId) byImport.set(String(c.importId), c);
+      if (c.slug) bySlug.set(c.slug, c);
     }
-    const ownedBySlug = new Map(), ownedByName = new Map(), ownedByType = new Map();
+    // owned 索引：slug（官网 api id，来自 join_result 对齐）、cardType 归一化 key、卡名。
+    const ownedBySlug = new Map(), ownedByName = new Map(), ownedByType = new Map(), ownedByKey = new Map();
     for (const o of owned) {
       ownedByType.set(o.cardType, o);
-      ownedBySlug.set(o.cardType, o);
-      if (o.titleZh) ownedByName.set(norm(o.titleZh), o);
-      if (o.titleEn) ownedByName.set(norm(o.titleEn), o);
+      if (o.slug) ownedBySlug.set(o.slug, o);
+      const k = keyOf(o.cardType);
+      if (k && !ownedByKey.has(k)) ownedByKey.set(k, o);
+      for (const t of [o.titleZh, o.titleEn, o.apiTitleZh, o.apiTitleEn]) {
+        if (!t) continue;
+        const n = norm(t);
+        if (!ownedByName.has(n)) ownedByName.set(n, o);
+      }
     }
-    return { cards, owned, byName, byTight, byImport, ownedBySlug, ownedByName, ownedByType };
+    return { cards, owned, byName, byTight, byImport, bySlug, ownedBySlug, ownedByName, ownedByType, ownedByKey };
   }
 
   function lookupCard(idx, name) {
@@ -56,14 +63,24 @@
     const n = String(name).trim();
     return idx.byName.get(norm(n)) || idx.byTight.get(tight(n)) || idx.byImport.get(n) || null;
   }
+  // 三路合并：卡名 → 官网 slug → cardType 归一化 key。名字优先，因为库存里的名字本身来自官网卡表。
   function ownedOf(idx, card) {
     if (!card) return null;
-    return (
-      (card.titleZh && idx.ownedByName.get(norm(card.titleZh))) ||
-      (card.titleEn && idx.ownedByName.get(norm(card.titleEn))) ||
-      idx.ownedByType.get(card.slug) ||
-      null
-    );
+    const byName = (card.titleZh && idx.ownedByName.get(norm(card.titleZh))) ||
+      (card.titleEn && idx.ownedByName.get(norm(card.titleEn)));
+    if (byName) return byName;
+    const s = card.slug || card.id;
+    if (s) {
+      const hit = idx.ownedBySlug.get(s) || idx.ownedByKey.get(keyOf(s));
+      if (hit) return hit;
+    }
+    if (card.importId) return idx.ownedByKey.get(keyOf(card.importId)) || null;
+    return null;
+  }
+
+  function lookupById(idx, slug) {
+    if (!slug) return null;
+    return idx.bySlug.get(slug) || null;
   }
 
   // Parse KARDS client "Copy Deck" text: lines like "4x (1K) 卡名" / "1x (3K) Monty"
@@ -186,6 +203,128 @@
     };
   }
 
+  // ---- 合成优先级：把「这套缺什么」和「天梯环境多热」交叉排序 ----
+  // 返回 items 按 score 降序；score = 出场率% × 缺口权重（缺 2 张以上记双倍）。inMeta=false 表示这张卡不在卡组库里统计过。
+  function gapPlan(analysis, meta, opts) {
+    const limit = (opts && opts.limit) || 12;
+    const usage = new Map();
+    ((meta && meta.topCards) || []).forEach(c => usage.set(c.slug, c));
+    const out = [];
+    ((analysis && analysis.rows) || []).forEach(r => {
+      if (!r.card || !r.missing || r.missing <= 0) return;
+      const u = usage.get(r.card.slug) || null;
+      const share = u ? u.share : 0;
+      out.push({
+        slug: r.card.slug, titleZh: r.card.titleZh, titleEn: r.card.titleEn,
+        faction: r.card.faction, rarity: r.card.rarity, kredits: r.card.kredits, type: r.card.type,
+        need: r.count, have: r.have || 0, missing: r.missing,
+        share: share, uses: u ? u.uses : 0, inMeta: !!u,
+        score: +(share * (r.missing > 1 ? 2 : 1)).toFixed(1)
+      });
+    });
+    out.sort((a, b) => b.score - a.score || b.missing - a.missing);
+    return {
+      deckCount: (meta && meta.deckCount) || 0,
+      total: out.length,
+      hot: out.filter(x => x.inMeta).length,
+      items: out.slice(0, limit)
+    };
+  }
+
+  // ---- 卡组库可行度：每套卡组在你的收藏下能凑多少 ----
+  function deckReadiness(decks, idx) {
+    return (decks || []).map((d, i) => {
+      let need = 0, have = 0, missing = 0, unknown = 0;
+      const gaps = [];
+      for (const c of d.cards || []) {
+        const cnt = c.count || 0;
+        need += cnt;
+        const card = (c.slug && lookupById(idx, c.slug)) || lookupCard(idx, c.name || c.titleZh || c.titleEn);
+        if (!card) { unknown += cnt; continue; }
+        const o = ownedOf(idx, card);
+        const owned = o ? (o.normal || 0) + (o.gold || 0) : 0;
+        const m = Math.max(0, cnt - owned);
+        have += Math.min(owned, cnt);
+        missing += m;
+        if (m > 0) gaps.push({ slug: card.slug, titleZh: card.titleZh, missing: m });
+      }
+      const known = Math.max(1, need - unknown);
+      return {
+        index: i, slug: d.slug, title: d.title, url: d.url, author: d.author,
+        faction: factionOfDeck(d.nations).main,
+        need, have, missing, unknown,
+        completeness: Math.round((have / known) * 100),
+        gaps: gaps.sort((a, b) => b.missing - a.missing)
+      };
+    });
+  }
+
+  // ---- 跨卡组合成收益：补哪张卡能同时改善最多卡组 ----
+  // 对卡组库里所有缺卡聚合：decks=出现在几套里、deficit=总缺张、unlocks=补上后能直接凑齐的套数。
+  function craftImpact(decks, idx, opts) {
+    const limit = (opts && opts.limit) || 40;
+    const acc = new Map();
+    const gapSlugs = [];          // 每套卡组还缺哪些 slug
+    const list = decks || [];
+    for (const d of list) {
+      const gaps = new Set();
+      for (const c of d.cards || []) {
+        const card = (c.slug && lookupById(idx, c.slug)) || lookupCard(idx, c.name || c.titleZh || c.titleEn);
+        if (!card) continue;
+        const o = ownedOf(idx, card);
+        const have = o ? (o.normal || 0) + (o.gold || 0) : 0;
+        const m = Math.max(0, (c.count || 0) - have);
+        if (m <= 0) continue;
+        gaps.add(card.slug);
+        const e = acc.get(card.slug) || {
+          slug: card.slug, titleZh: card.titleZh, titleEn: card.titleEn,
+          faction: card.faction, rarity: card.rarity, kredits: card.kredits,
+          decks: 0, copies: 0, deficit: 0
+        };
+        e.decks++; e.copies += c.count || 0; e.deficit += m;
+        acc.set(card.slug, e);
+      }
+      gapSlugs.push(gaps);
+    }
+    const out = Array.from(acc.values());
+    const n = list.length || 1;
+    for (const e of out) {
+      e.share = +(e.decks / n * 100).toFixed(1);
+      // 补上这张卡后，只有一种缺口的卡组会立刻齐备
+      e.unlocks = gapSlugs.filter(g => g.size === 1 && g.has(e.slug)).length;
+      e.score = +(e.decks * (1 + (e.unlocks ? 0.5 : 0)) * (e.deficit > 1 ? 1.2 : 1)).toFixed(1);
+    }
+    out.sort((a, b) => b.score - a.score || b.decks - a.decks || b.deficit - a.deficit);
+    return {
+      deckCount: list.length, totalCards: out.length,
+      unlockCards: out.filter(e => e.unlocks > 0).length,
+      items: out.slice(0, limit)
+    };
+  }
+
+  // ---- 收藏概况（含官网卡表对齐率）----
+  function ownedStats(idx) {
+    let copies = 0, gold = 0, slugged = 0;
+    const byFaction = {}, byRarity = {};
+    (idx.owned || []).forEach(o => {
+      copies += o.total || 0;
+      gold += o.gold || 0;
+      if (o.slug) slugged++;
+      const fa = o.faction || '未知';
+      byFaction[fa] = (byFaction[fa] || 0) + 1;
+      const ra = o.rarity || '未知';
+      byRarity[ra] = (byRarity[ra] || 0) + 1;
+    });
+    const species = (idx.owned || []).length;
+    const pool = (idx.cards || []).length;
+    return {
+      species, copies, gold, slugged,
+      matchRate: species ? Math.round(slugged / species * 100) : 0,
+      pool, poolShare: pool ? Math.round(species / pool * 100) : 0,
+      byFaction, byRarity
+    };
+  }
+
   // ---- 客户端内存导出（UE4SS 写出的 LibraryCard TSV）----
   // 归一化卡 ID：card_unit_welsh_guards / welsh_guards / card_event_orp_orzel 都收敛到同一 key。
   function keyOf(s) {
@@ -244,5 +383,11 @@
     return { rows: out, matched: matched, unmatched: unmatched };
   }
 
-  return { FACTIONS, TYPES, RARITIES, norm, tight, keyOf, buildIndex, lookupCard, ownedOf, parseDeckText, analyze, factionOfDeck, computeMeta, parseLibraryTsv, ownedFromRows };
+  return {
+    FACTIONS, TYPES, RARITIES, norm, tight, keyOf,
+    buildIndex, lookupCard, lookupById, ownedOf,
+    parseDeckText, analyze, factionOfDeck, computeMeta,
+    gapPlan, deckReadiness, ownedStats, craftImpact,
+    parseLibraryTsv, ownedFromRows
+  };
 });

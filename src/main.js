@@ -111,7 +111,7 @@ function startApi() {
             return json(res, 200, { total: list.length, items: list.slice(0, limit) });
           }
           if (url.pathname === '/api/collection') {
-            return json(res, 200, { total: state.owned.length, items: state.owned });
+            return json(res, 200, { total: state.owned.length, stats: KH.ownedStats(state.idx), items: state.owned });
           }
           if (url.pathname === '/api/decks') {
             const faction = url.searchParams.get('faction');
@@ -120,6 +120,13 @@ function startApi() {
             return json(res, 200, { total: list.length, items: list });
           }
           if (url.pathname === '/api/meta') return json(res, 200, state.meta);
+          if (url.pathname === '/api/readiness') {
+            return json(res, 200, { total: state.decks.length, items: KH.deckReadiness(state.decks, state.idx) });
+          }
+          if (url.pathname === '/api/plan') {
+            const limit = Math.min(500, parseInt(url.searchParams.get('limit') || '50', 10));
+            return json(res, 200, KH.craftImpact(state.decks, state.idx, { limit }));
+          }
           if (url.pathname === '/api/parse' || url.pathname === '/api/gaps') {
             let text = url.searchParams.get('text') || url.searchParams.get('code');
             if (req.method === 'POST') {
@@ -129,7 +136,7 @@ function startApi() {
             if (!text) return json(res, 400, { error: 'missing text' });
             return json(res, 200, KH.analyze(text, state.idx));
           }
-          return json(res, 404, { error: 'not found', paths: ['/api/health', '/api/cards', '/api/collection', '/api/decks', '/api/meta', '/api/parse'] });
+          return json(res, 404, { error: 'not found', paths: ['/api/health', '/api/cards', '/api/collection', '/api/decks', '/api/meta', '/api/readiness', '/api/plan', '/api/parse'] });
         } catch (e) {
           return json(res, 500, { error: String(e && e.message || e) });
         }

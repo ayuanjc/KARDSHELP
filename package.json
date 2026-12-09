@@ -1,7 +1,7 @@
 {
   "name": "kardshelp",
   "productName": "KARDSHELP",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "KARDS deck checker & meta companion — offline deck import, collection gap analysis, ladder environment insights",
   "main": "src/main.js",
   "author": "ayuan",

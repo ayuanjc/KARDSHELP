@@ -19,6 +19,21 @@ console.log('meta decks=' + m.deckCount + ' factions=' + m.factions.slice(0, 4).
 console.log('topCards=' + m.topCards.slice(0, 5).map(c => c.titleZh + ' ' + c.share + '%').join(' | '));
 console.log('curve=' + m.curve.map(c => c.cost + 'K:' + c.copies).join(' '));
 console.log('parse 中文卡名: ' + JSON.stringify(KH.parseDeckText('4x (1K) 帝国敕令\n1x (2K) 威尔士卫队').entries));
+// ---- 数据对齐与派生分析 ----
+const st = KH.ownedStats(idx);
+console.log('ownedStats: species=' + st.species + ' copies=' + st.copies + ' gold=' + st.gold +
+  ' slug=' + st.slugged + ' 对齐=' + st.matchRate + '% 卡池占比=' + st.poolShare + '%');
+const rd = KH.deckReadiness(decks, idx);
+const sorted = rd.slice().sort((a, b) => b.completeness - a.completeness);
+console.log('readiness: avg=' + Math.round(rd.reduce((a, d) => a + d.completeness, 0) / rd.length) + '%' +
+  ' best=' + (sorted[0].title || '').slice(0, 22) + ' ' + sorted[0].completeness + '%' +
+  ' worst=' + (sorted[sorted.length - 1].title || '').slice(0, 22) + ' ' + sorted[sorted.length - 1].completeness + '%');
+const ci = KH.craftImpact(decks, idx, { limit: 6 });
+console.log('craftImpact: 缺口卡种=' + ci.totalCards + ' 可解锁卡=' + ci.unlockCards);
+ci.items.slice(0, 5).forEach(e => console.log('  ' + e.titleZh + ' 在 ' + e.decks + ' 套 · 缺 ' + e.deficit + ' 张 · 分 ' + e.score));
+const gp = KH.gapPlan(res, m, { limit: 5 });
+console.log('gapPlan: hot=' + gp.hot + '/' + gp.total);
+gp.items.forEach(x => console.log('  ' + x.titleZh + ' 缺' + x.missing + ' 出场' + x.share + '% 分' + x.score));
 // ---- UE4SS 导出 TSV 的解析与对齐（本机有导出文件时实测） ----
 const dumpCandidates = [
   process.env.KH_KARDS_DIR ? path.join(process.env.KH_KARDS_DIR, 'ue4ss/Mods/KARDS_Export/Output/kards_collection.tsv') : null,
